@@ -43,13 +43,13 @@ main,header,footer{position:relative;z-index:1}
 h1{font:600 clamp(36px,5.2vw,58px)/1.04 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0;text-wrap:balance}
 .sub{color:var(--mute);margin:14px 0 0;max-width:56ch;font-size:17px}
 .ctrls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.seg{position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px}
-.seg button{position:relative;z-index:1;border:0;background:none;padding:0 20px;height:44px;border-radius:999px;cursor:pointer;font-weight:500;color:var(--mute);transition:color .25s;white-space:nowrap}
+.seg{position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:3px}
+.seg button{position:relative;z-index:1;border:0;background:none;padding:0 16px;height:34px;font-size:14px;border-radius:999px;cursor:pointer;font-weight:500;color:var(--mute);transition:color .25s;white-space:nowrap}
 .seg button[aria-pressed=true]{color:var(--ink)}
-.seg .th{position:absolute;top:4px;bottom:4px;left:4px;width:calc((100% - 8px)/var(--n));border-radius:999px;background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line);transform:translateX(calc(100% * var(--x)));transition:transform .45s cubic-bezier(.3,.8,.2,1)}
-.seg.mode{font-size:17px}
-.seg.mode button{height:52px;padding:0 26px;display:flex;align-items:center;justify-content:center;gap:8px}
-.seg.mode button i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.5}
+.seg .th{position:absolute;top:3px;bottom:3px;left:3px;width:calc((100% - 6px)/var(--n));border-radius:999px;background:var(--bg);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line);transform:translateX(calc(100% * var(--x)));transition:transform .45s cubic-bezier(.3,.8,.2,1)}
+.seg.mode{font-size:14px}
+.seg.mode button{height:34px;padding:0 16px;display:flex;align-items:center;justify-content:center;gap:8px}
+.seg.mode button i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.5}
 .seg.mode button[data-v=good][aria-pressed=true]{color:var(--good)}
 .seg.mode button[data-v=bad][aria-pressed=true]{color:var(--bad)}
 .seg.mode button[aria-pressed=true] i{opacity:1}
