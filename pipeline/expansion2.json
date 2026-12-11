@@ -1,0 +1,374 @@
+{
+ "us": {
+  "good": [
+   [
+    "Health",
+    "38.6",
+    "per 100k",
+    "Stroke death rate is down nearly 80% since 1950",
+    "The age-adjusted stroke death rate fell from 181 per 100,000 in 1950 to 38.6 in 2024. Most of the drop came before 2010; it has been roughly flat since.",
+    "CDC NCHS",
+    "2024",
+    "t:1950:180.7,1960:177.9,1970:147.7,1980:96.4,1990:65.5,2000:60.9,2010:39.1,2018:37.1,2024:38.6",
+    "https://cdc.gov/nchs/products/databriefs/db548.htm",
+    "US stroke deaths per 100k (age-adjusted)"
+   ],
+   [
+    "Health",
+    "−77%",
+    "",
+    "Air-pollution death rate fell by three-quarters",
+    "The age-adjusted rate of deaths linked to air pollution fell from 57 per 100,000 in 1990 to 13 in 2023. Yearly deaths fell from about 186,000 to 83,000, even as the population grew and aged.",
+    "Health Effects Institute (State of Global Air) / IHME GBD",
+    "2023",
+    "t:1990:57.2,1995:55.4,2000:49.5,2005:40.9,2010:24.6,2015:18.9,2019:16.3,2021:15.5,2023:13",
+    "https://www.stateofglobalair.org/data",
+    "US deaths from air pollution per 100k (age-standardized)"
+   ],
+   [
+    "Health",
+    "8.2%",
+    "",
+    "Fewer older Americans are living with dementia",
+    "The share of adults 72 and older with dementia fell from 11.9% in 2011 to 9.2% in 2019, before the pandemic. It dropped to 8.2% in 2021, partly because COVID killed many people who had dementia.",
+    "University of Michigan (NHATS, NIA-funded)",
+    "2021",
+    "t:2011:11.9,2019:9.2,2020:9.6,2021:8.2",
+    "https://news.umich.edu/covid-accelerated-declines-in-dementia-trends-for-us-older-adults",
+    "US adults 72+ with dementia, %"
+   ],
+   [
+    "Money",
+    "$215,900",
+    "",
+    "Typical family wealth is up 82% since 1989",
+    "The median family's net worth was $215,900 in 2025, up from $118,400 in 1989 (both in 2025 dollars). It fell sharply after the 2008 crash, then recovered to new highs.",
+    "Federal Reserve (Survey of Consumer Finances)",
+    "2025",
+    "t:1989:118.4,1995:122.5,2001:158.6,2004:160.1,2007:188.9,2010:115.5,2013:113.1,2016:131.3,2019:154.4,2022:211.1,2025:215.9",
+    "https://www.federalreserve.gov/econres/scfindex.htm",
+    "US median family net worth, thousands of 2025 dollars"
+   ],
+   [
+    "Money",
+    "54.9%",
+    "",
+    "More families are saving in retirement accounts",
+    "55% of families had a retirement account such as a 401(k) or IRA in 2025, up from 37% in 1989. The typical holder's balance grew from $28,000 to $106,000, after inflation.",
+    "Federal Reserve (Survey of Consumer Finances)",
+    "2025",
+    "t:1989:37.1,1992:40.1,1995:45.3,1998:48.9,2001:52.8,2004:49.9,2007:53,2010:50.4,2013:49.2,2016:52.1,2019:50.5,2022:54.3,2025:54.9",
+    "https://www.federalreserve.gov/econres/scfindex.htm",
+    "US families with a retirement account, %"
+   ],
+   [
+    "Money",
+    "4.1%",
+    "",
+    "Fewer households are without a bank account",
+    "4.1% of US households had no bank or credit union account in 2025, the lowest since the FDIC survey began in 2009. The rate peaked at 8.2% in 2011.",
+    "FDIC",
+    "2025",
+    "t:2009:7.6,2011:8.2,2013:7.7,2015:7,2017:6.5,2019:5.4,2021:4.5,2023:4.2,2025:4.1",
+    "https://content.govdelivery.com/accounts/USFDIC/bulletins/434f4e0",
+    "US households with no bank account, %"
+   ],
+   [
+    "Family",
+    "2.4%",
+    "",
+    "Smoking during pregnancy fell by two-thirds since 2016",
+    "2.4% of women who gave birth in 2024 smoked cigarettes while pregnant, down from 7.2% in 2016. Smoking in pregnancy raises the risk of preterm birth and sudden infant death.",
+    "CDC NCHS (birth certificates)",
+    "2024",
+    "t:2016:7.2,2021:4.6,2022:3.7,2023:3,2024:2.4",
+    "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf",
+    "US mothers who smoked during pregnancy, %"
+   ],
+   [
+    "Health",
+    "31,426",
+    "deaths",
+    "COVID deaths fell more than 90% from the 2021 peak",
+    "COVID-19 was the underlying cause of about 417,000 US deaths in 2021 and 31,400 in 2024. It fell from the 3rd leading cause of death to the 15th.",
+    "CDC NCHS",
+    "2024",
+    "t:2020:350831,2021:416893,2022:186552,2023:49932,2024:31426",
+    "https://cdc.gov/nchs/products/databriefs/db548.htm",
+    "US deaths with COVID-19 as the underlying cause"
+   ],
+   [
+    "Health",
+    "11.2%",
+    "",
+    "Fewer adults have high cholesterol than in 2000",
+    "11.2% of adults had high total cholesterol in 2021–2023, down from 18.3% in 1999–2000 (age-adjusted). Most of the drop came by 2014; it has been roughly flat since.",
+    "CDC NCHS (NHANES)",
+    "2023",
+    "t:2000:18.3,2002:16.5,2004:16.8,2006:15.7,2008:14.3,2010:13.4,2012:12.9,2014:11,2016:12.4,2020:10,2023:11.2",
+    "https://www.cdc.gov/nchs/products/databriefs/db515.htm",
+    "US adults 20+ with high total cholesterol, % (age-adjusted)"
+   ],
+   [
+    "Health",
+    "25.6",
+    "per 100k",
+    "Death rate for young children fell over 80% since 1950",
+    "Children aged 1–4 died at a rate of 25.6 per 100,000 in 2024, down from 139 in 1950. The rate rose slightly from 2018 to 2023 before falling again.",
+    "CDC NCHS",
+    "2024",
+    "t:1950:139.4,1960:109.1,1970:84.5,1980:63.9,1990:46.8,2000:32.4,2010:26.5,2018:24,2023:27.3,2024:25.6",
+    "https://cdc.gov/nchs/products/databriefs/db548.htm",
+    "US deaths per 100k children aged 1–4"
+   ],
+   [
+    "Youth",
+    "−89%",
+    "",
+    "Crime against students at school fell nearly 90%",
+    "Students aged 12–18 suffered about 20 thefts or violent crimes at school per 1,000 students in 2023, down from 182 in 1992.",
+    "NCES / BJS (National Crime Victimization Survey)",
+    "2023",
+    "t:1992:181.5,1995:172.2,2000:84.9,2005:63.2,2010:34.9,2015:32.9,2019:30,2022:21.7,2023:20",
+    "https://nces.ed.gov/programs/digest/d24/tables/dt24_228.20.asp",
+    "US victimizations at school per 1,000 students aged 12–18"
+   ],
+   [
+    "Youth",
+    "34.6%",
+    "",
+    "Far fewer children breathe secondhand smoke",
+    "About 35% of children aged 4–17 had nicotine from tobacco smoke in their blood in 2017–2020, down from 84% in 1988–1994. Progress has slowed since about 2012.",
+    "Federal Interagency Forum on Child and Family Statistics (CDC NHANES)",
+    "2020",
+    "t:1994:84.4,2000:64.2,2002:52.6,2004:61.1,2006:48.9,2008:50,2010:39.6,2012:37.3,2014:35.5,2016:35.6,2020:34.6",
+    "https://www.childstats.gov/americaschildren/tables/phy2a.asp?popup=true",
+    "US children 4–17 with detectable cotinine (smoke exposure), %"
+   ],
+   [
+    "Health",
+    "11.6%",
+    "",
+    "Far fewer older adults have lost all their teeth",
+    "11.6% of adults 60 and older had no natural teeth in 2017–2018, down from 26.3% in 1999–2000. Losing all your teeth makes it harder to eat a healthy diet.",
+    "CDC NCHS (NHANES)",
+    "2018",
+    "t:2000:26.3,2002:22.7,2004:24.8,2006:19.6,2008:18.5,2010:15.3,2012:14.4,2014:14.1,2016:11.5,2018:11.6",
+    "https://data.cdc.gov/National-Center-for-Health-Statistics/DQS-NHANES-Select-Oral-Health-Prevalence-Estimates/36ue-xht5",
+    "US adults 60+ with no natural teeth, %"
+   ],
+   [
+    "Money",
+    "63%",
+    "",
+    "More adults could cover a $400 emergency in cash",
+    "63% of adults said they could pay an unexpected $400 bill with cash or its equivalent in 2025, up from 50% in 2013. It peaked at 68% in 2021 and has held at 63% since 2022.",
+    "Federal Reserve (Survey of Household Economics and Decisionmaking)",
+    "2025",
+    "t:2013:50,2014:53,2015:54,2016:56,2017:59,2018:61,2019:63,2020:64,2021:68,2022:63,2023:63,2024:63,2025:63",
+    "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm",
+    "US adults who would cover a $400 emergency with cash or equivalent, %"
+   ],
+   [
+    "Education",
+    "64.5%",
+    "",
+    "More college students finish their degree",
+    "64.5% of full-time students who started at a 4-year college in 2017 earned a bachelor's degree there within six years, up from 55.4% of those who started in 1996. The rate has been flat since the 2015 entering class.",
+    "NCES (Digest of Education Statistics)",
+    "2023",
+    "t:1996:55.4,2000:57.6,2003:57.8,2006:59.2,2009:59.4,2012:62.4,2015:64.6,2016:64.6,2017:64.5",
+    "https://nces.ed.gov/programs/digest/d24/tables/dt24_326.10.asp",
+    "US 6-year bachelor's graduation rate, % (by entering class)"
+   ],
+   [
+    "Health",
+    "−90%",
+    "",
+    "Cancer-causing HPV infections in teen girls fell 90%",
+    "Infection with the HPV types behind most cervical cancers fell from 11.5% of girls aged 14–19 in 2003–2006 to about 1% in 2015–2018, after the vaccine arrived in 2006.",
+    "CDC (NHANES, MMWR)",
+    "2018",
+    "t:2006:11.5,2010:5,2014:3.3,2018:1.1",
+    "https://www.cdc.gov/mmwr/volumes/70/wr/mm7012a2.htm",
+    "US girls 14–19 with vaccine-type HPV infection, %"
+   ],
+   [
+    "Health",
+    "2.6%",
+    "",
+    "Fewer hospital patients catch infections there",
+    "2.6% of US hospital patients had an infection picked up in the hospital in 2023, down from 4.0% in 2011. That is about 518,000 such infections a year, down from roughly 720,000.",
+    "CDC (Emerging Infections Program prevalence surveys)",
+    "2023",
+    "t:2011:4,2015:3.2,2023:2.6",
+    "https://www.cdc.gov/hai/data/",
+    "US hospital patients with a hospital-acquired infection, %"
+   ]
+  ],
+  "bad": [
+   [
+    "Money",
+    "50%",
+    "",
+    "Half of kids now out-earn their parents, down from 90%",
+    "About 92% of Americans born in 1940 earned more at age 30 than their parents had at that age, after inflation. For those born in 1984, it was about 50%.",
+    "Opportunity Insights (Chetty et al., Science 2017)",
+    "2014",
+    "t:1940:91.5,1945:86.4,1950:78.5,1955:69.6,1960:62.3,1965:59.3,1970:61,1975:58.6,1980:50,1984:50.3",
+    "https://opportunityinsights.org/paper/the-fading-american-dream/",
+    "US children earning more than their parents at 30, % (by birth year)"
+   ],
+   [
+    "Family",
+    "8.5%",
+    "",
+    "Diabetes in pregnancy is up 40% since 2016",
+    "8.5% of mothers who gave birth in 2024 developed diabetes during pregnancy, up from 6.0% in 2016. It raises risks for mother and baby, including high birth weight and later type 2 diabetes.",
+    "CDC NCHS (birth certificates)",
+    "2024",
+    "t:2016:6,2020:7.8,2021:8.3,2024:8.5",
+    "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf",
+    "US mothers with gestational diabetes, %"
+   ],
+   [
+    "Health",
+    "25.4%",
+    "",
+    "More adults report trouble remembering or concentrating",
+    "25% of US adults reported at least some difficulty remembering or concentrating in 2025, up from 16% in 2019. Among adults aged 18–34, it doubled, from 13% to 26%.",
+    "CDC NCHS (National Health Interview Survey)",
+    "2025",
+    "t:2019:16.4,2020:17.5,2021:20.6,2022:20.2,2023:20.5,2024:23.6,2025:25.4",
+    "https://data.cdc.gov/National-Center-for-Health-Statistics/DQS-NHIS-Adult-Summary-Health-Statistics/gj3i-hsbz",
+    "US adults with difficulty remembering or concentrating, %"
+   ]
+  ]
+ },
+ "world": {
+  "good": [
+   [
+    "Health",
+    "92",
+    "per 100k",
+    "Air-pollution death rate has halved since 1990",
+    "The age-adjusted death rate from air pollution fell from 180 per 100,000 in 1990 to 92 in 2023, mostly because fewer homes burn solid fuel. Because the population grew and aged, yearly deaths stayed near 8 million.",
+    "Health Effects Institute (State of Global Air) / IHME GBD",
+    "2023",
+    "t:1990:180,1995:171,2000:160,2005:143,2010:125,2015:112,2019:97.2,2021:92.3,2023:92",
+    "https://www.stateofglobalair.org/data",
+    "World deaths from air pollution per 100k (age-standardized)"
+   ],
+   [
+    "Health",
+    "78%",
+    "",
+    "More homes have soap and water for handwashing",
+    "78% of people had a place to wash hands with soap and water at home in 2024, up from 69% in 2017. Handwashing cuts diarrhoea and respiratory infections.",
+    "WHO / UNICEF JMP via World Bank",
+    "2024",
+    "t:2017:68.8,2018:70.2,2019:71.4,2020:72.5,2021:73.9,2022:75.1,2023:77.5,2024:78",
+    "https://data.worldbank.org/indicator/SH.STA.HYGN.ZS?locations=1W",
+    "World population with basic handwashing facilities at home, %"
+   ],
+   [
+    "Money",
+    "26%",
+    "",
+    "Fewer people face hardship from medical bills",
+    "26% of people lived in households where out-of-pocket health costs caused financial hardship in 2022, down from 34% in 2000. That is still about 2.1 billion people.",
+    "WHO / World Bank (UHC Global Monitoring Report 2025)",
+    "2022",
+    "t:2000:33.56,2003:33.04,2006:31.4,2009:30.25,2012:28.9,2015:28,2018:26.89,2020:26.6,2022:26.02",
+    "https://www.worldbank.org/en/topic/universalhealthcoverage/publication/2025-global-monitoring-report-gmr",
+    "World population facing financial hardship from health costs, %"
+   ],
+   [
+    "Nature",
+    "10.9M",
+    "hectares a year",
+    "Deforestation has slowed by nearly 40% since the 1990s",
+    "About 10.9 million hectares of forest were cleared each year in 2015–2025, down from 17.6 million a year in the 1990s. That is still an area about the size of South Korea every year.",
+    "FAO (Global Forest Resources Assessment 2025)",
+    "2025",
+    "t:2000:17.6,2015:13.6,2025:10.9",
+    "https://openknowledge.fao.org/server/api/core/bitstreams/2dee6e93-1988-4659-aa89-30dd20b43b15/content/FRA-2025/forest-extent-and-change.html",
+    "World deforestation, million hectares per year (period average)"
+   ],
+   [
+    "Health",
+    "33%",
+    "",
+    "HPV vaccination of girls has nearly tripled in a decade",
+    "33% of girls worldwide were vaccinated against HPV by age 15 in 2025, up from 12% in 2015. The vaccine prevents most cervical cancer, which kills about 350,000 women a year.",
+    "WHO / UNICEF (WUENIC)",
+    "2025",
+    "t:2015:12,2017:15,2019:17,2021:16,2022:20,2023:26,2024:31,2025:33",
+    "https://www.who.int/en/news-room/fact-sheets/detail/immunization-coverage",
+    "Girls vaccinated against HPV by target age, % (world)"
+   ],
+   [
+    "Money",
+    "79.6%",
+    "",
+    "Four in five older people now receive a pension",
+    "79.6% of people above retirement age worldwide received an old-age pension in 2023, up from 70.5% in 2009. Coverage is near-universal in rich countries but about 13% in low-income ones.",
+    "ILO (World Social Protection Report 2024–26 / ILOSTAT)",
+    "2023",
+    "t:2009:70.5,2011:70.6,2013:71.2,2015:74.1,2017:75.7,2019:78.2,2021:79.4,2023:79.6",
+    "https://ilostat.ilo.org/the-plight-of-older-workers-in-labour-underutilization",
+    "World population above retirement age receiving a pension, %"
+   ],
+   [
+    "Money",
+    "4.8%",
+    "",
+    "World unemployment is the lowest since 1991",
+    "4.8% of the world's labour force was unemployed in 2025, the lowest in ILO estimates that start in 1991. It peaked at 6.6% in the 2020 pandemic year.",
+    "ILO modelled estimates via World Bank",
+    "2025",
+    "t:1991:5.12,1995:5.92,2000:6.11,2003:6.48,2007:5.77,2009:6.41,2015:6,2019:5.59,2020:6.59,2022:5.23,2024:4.81,2025:4.79",
+    "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS?locations=1W",
+    "World unemployment rate, % of labour force"
+   ],
+   [
+    "Family",
+    "14.7%",
+    "",
+    "Fewer babies are born underweight",
+    "14.7% of babies worldwide were born weighing under 2.5 kg in 2020, down from 16.6% in 2000. Progress has slowed since about 2015, and about 20 million babies a year are still born too small.",
+    "UNICEF / WHO (joint low birthweight estimates)",
+    "2020",
+    "t:2000:16.57,2003:16.43,2006:15.89,2009:15.42,2012:15,2014:14.76,2016:14.62,2018:14.65,2020:14.72",
+    "https://data.worldbank.org/indicator/SH.STA.BRTW.ZS?locations=1W",
+    "World babies born with low birthweight, %"
+   ],
+   [
+    "Health",
+    "39.8%",
+    "",
+    "Fewer young children are anaemic than in 2000",
+    "39.8% of children aged 6–59 months had anaemia in 2019, down from 48.0% in 2000. Progress stalled after about 2015, and anaemia still affects about 270 million young children.",
+    "WHO (Global anaemia estimates)",
+    "2019",
+    "t:2000:48,2003:46,2006:44.3,2009:42.4,2012:40.8,2015:40,2017:39.8,2019:39.8",
+    "https://www.who.int/data/gho/data/themes/topics/anaemia_in_women_and_children",
+    "World children 6–59 months with anaemia, %"
+   ]
+  ],
+  "bad": [
+   [
+    "Health",
+    "36%",
+    "",
+    "More children and teens are nearsighted",
+    "About 36% of 5- to 19-year-olds were nearsighted in studies from 2020–2023, up from 24% in 1990–2000. Myopia is highest in East Asia and among teenagers.",
+    "British Journal of Ophthalmology (meta-analysis of 276 studies)",
+    "2023",
+    "t:2000:24,2010:25,2019:30,2023:36",
+    "https://www.eurekalert.org/news-releases/1058745",
+    "Children and teens (5–19) with myopia, % (pooled studies, by period)"
+   ]
+  ]
+ }
+}

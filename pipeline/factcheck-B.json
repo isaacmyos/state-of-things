@@ -1,0 +1,605 @@
+[
+ {
+  "title": "Violent crime rate is less than half its early-1990s peak",
+  "verdict": "ok",
+  "problems": [
+   "Verified against FBI 'UCR Summary of Reported Crimes in the Nation, 2025' PDF: 327.6 (2025), 362.9 (2024), the 2006-2022 sums from Figure 1, and murder at 4.1 tied with 1955-56. Caveats only: the 1991 point (758.2) comes from an older CIUS vintage, and the 2013 rape-definition change slightly raises later years, so the true decline is if anything understated."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "New HIV infections are falling",
+  "verdict": "ok",
+  "problems": [
+   "Healthy People 2030 HIV-01 table matches all six points (37,000 down to 31,800). The 2019-2023 CDC incidence report has been delayed, so 2022 is still the latest estimate."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fine-particle air pollution is down 45% since 2000",
+  "verdict": "ok",
+  "problems": [
+   "EPA pm25_national_trends_2025.xlsx, sheet 'Trends Sites, 2000-2025', Median column, matches every point. 7.4/13.5 = -45%.",
+   "Context, not an error: the 9 ug/m3 annual standard was upheld by the D.C. Circuit in June 2026, but EPA still contests it, so 'national standard of 9' is accurate today but could change."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "High schoolers using any tobacco or vape product fell by more than half since 2011",
+  "verdict": "ok",
+  "problems": [
+   "10.1% (2024) and 12.6% (2023) match MMWR 73(41). 2019 = 31.2, 2020 = 23.6 and 2021 = 13.4 are consistent with the CDC/MMWR reports. The 2025 combined figure of 7.2% matches the FDA release.",
+   "Caveat: the 2011-2017 points come from an FDA chart via a secondary PDF. Survey mode changes in 2019-2021 limit long-run comparability, and the 2025 high-school-only figure, in the Nicotine & Tobacco Research article, was not used."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Property crime rate is down 70% since 1991",
+  "verdict": "ok",
+  "problems": [
+   "Matches the FBI 2025 PDF: 1,534.8 and 1,761.1, and the Figure 2 component sums. 1,534.8/5,140.2 = -70%. 'Burglary and larceny at 20-year lows' is stated on p.10."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Federal debt is nearly as large as the whole economy",
+  "verdict": "ok",
+  "problems": [
+   "The FRED FYPUGDA188S CSV matches every point: 1946 106.3; 1950 73.0; 2025 97.75. FY2026 is not yet in the series."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Health care takes 18% of the economy, up from 5% in 1960",
+  "verdict": "ok",
+  "problems": [
+   "CMS NHE24_Summary.csv matches every share-of-GDP point, along with $5,278.6B and $15,474 per person. The NHE fact sheet confirms 18.0% to 20.6% by 2034."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "People killed by guns",
+  "verdict": "fix",
+  "problems": [
+   "Chart verified: 23,875 (1968) and 38,317 (1991) per MMWR 43(03); 44,447 (2024) per CDC via Pew and JHU. The 5% drop from 2023 is correct.",
+   "Spin: the 1968-2024 count chart shows a near doubling, but per person the rate (12.8 per 100k in 2024) is below the 1974 peak of 16.3 (Pew/CDC). The description should say so. Most gun deaths (27,593) were suicides.",
+   "The sourceUrl is a 1994 MMWR that covers only 1968-1991. Switch it to a page covering the 2024 figure.",
+   "Caveat: CDC codes 1968-78 as 'firearms or explosives'."
+  ],
+  "corrected_row": [
+   "Safety",
+   "44,447",
+   "deaths",
+   "People killed by guns",
+   "44,447 people died from gun injuries in 2024 (all intents; most were suicides), down 5% from 2023 but still above the 39,707 of 2019. The yearly count is up 86% since 1968, but per person the rate (12.8 per 100,000) is below its 1974 peak of 16.3.",
+   "CDC (via Pew Research Center)",
+   "2024",
+   "t:1968:23875,1991:38317,2019:39707,2021:48830,2024:44447",
+   "https://www.pewresearch.org/short-reads/2026/04/28/what-the-data-says-about-gun-deaths-in-the-us/",
+   "US gun deaths per year (all intents)"
+  ]
+ },
+ {
+  "title": "Suicides",
+  "verdict": "fix",
+  "problems": [
+   "Chart verified: 20,588 (1964, NCHS Series 20 No. 5); 23,480 and 26,869 (MMWR 1970-1980); 48,824 (2024). NCHS Data Brief 572 confirms the 13.7 rate and no significant change since 2017.",
+   "'Now a top-10 cause of death' implies something new. Suicide was 10th in 1980 and through the 2010s, fell to 11th, and returned to 10th in 2024.",
+   "Spin: the long-run count chart (x2.4 since 1964) partly reflects population growth (about x1.8), so say that.",
+   "The sourceUrl is the 1967 report. Use NCHS Data Brief 572 for the headline figures."
+  ],
+  "corrected_row": [
+   "Health",
+   "48,824",
+   "deaths",
+   "Suicides",
+   "48,824 Americans died by suicide in 2024. The age-adjusted rate (13.7 per 100,000) has not changed significantly since 2017, and suicide was again the 10th leading cause of death. The yearly count has more than doubled since 1964, partly because the population grew.",
+   "CDC NCHS",
+   "2024",
+   "t:1964:20588,1970:23480,1980:26869,1992:30484,2014:42773,2024:48824",
+   "https://www.cdc.gov/nchs/products/databriefs/db572.htm",
+   "US suicides per year"
+  ]
+ },
+ {
+  "title": "12th-grade reading scores have fallen 10 points since 1992",
+  "verdict": "ok",
+  "problems": [
+   "NAEP API (national, grade 12 reading composite) returns 1992 = 292.15 (R2 sample), 1998 = 290.17, 2005 = 286.03, 2013 = 288.43, 2019 = 285.48 and 2024 = 282.65, which confirms the one-decimal values. Math: 2005 = 150.0, 2019 = 150.3, 2024 = 146.9, so 147 is the lowest. NAEP's text says '10 points lower than 1992' and 'lower than all previous assessments'."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Adults with obesity",
+  "verdict": "fix",
+  "problems": [
+   "(US row; the world row has the same title.) Values match NCHS Health E-Stat Tables: 13.4 / 14.5 / 15.0 (ages 20-74), 22.9 (1988-94), 33.7 (2007-08), and 40.3 age-adjusted (2021-23).",
+   "The sourceUrl is the superseded 2017-18 edition, which lacks the 2023 point. NCHS Health E-Stat 111 (Feb 2026) covers 1960-62 to 2021-23.",
+   "The description is empty. Add context: the rate has leveled off (41.9% in 2017-Mar 2020, 40.3% in 2021-23; not a significant change since 2013-14).",
+   "Caveat: the 2021-23 NHANES exam response rate was only 25.6%."
+  ],
+  "corrected_row": [
+   "Health",
+   "40%",
+   "",
+   "Adults with obesity",
+   "About 40% of US adults had obesity in 2021–23, up from 13% in 1960–62. The rate has leveled off since 2017–2020 (41.9%). Measured heights and weights, age-adjusted.",
+   "CDC NHANES",
+   "2023",
+   "t:1962:13.4,1974:14.5,1980:15,1994:22.9,2008:33.7,2023:40.3",
+   "https://www.cdc.gov/nchs/data/hestat/hestat111.htm",
+   "US adults (20+) with obesity, % (measured, age-adjusted, NHANES)"
+  ]
+ },
+ {
+  "title": "Americans rate their lives lower than in the early 2010s",
+  "verdict": "fix",
+  "problems": [
+   "The OWID CSV matches every point. WHR 2026 lists the US at 6.82 and 23rd.",
+   "Wording: 6.82 is the WHR's three-year average (2023-2025), not 'the latest survey'."
+  ],
+  "corrected_row": [
+   "Society",
+   "6.8",
+   "/ 10",
+   "Americans rate their lives lower than in the early 2010s",
+   "Asked to rate their lives from 0 (worst possible) to 10 (best possible), Americans averaged 6.82 over 2023–2025, down from 7.27 in 2011. That puts the US 23rd in the World Happiness Report 2026, up from a record-low 24th the year before.",
+   "World Happiness Report / Gallup",
+   "2025",
+   "t:2011:7.27,2012:7.08,2014:7.12,2016:6.99,2017:6.89,2019:6.94,2021:6.98,2022:6.89,2023:6.73,2024:6.72,2025:6.82",
+   "https://ourworldindata.org/grapher/happiness-cantril-ladder?country=~USA",
+   "US average life evaluation (Cantril ladder, 0–10)"
+  ]
+ },
+ {
+  "title": "Seriously late credit card debt is back near its 2010 peak",
+  "verdict": "fix",
+  "problems": [
+   "Chart values match the NY Fed HHD_C_Report_2026Q3.xlsx, 'Page 12 Data', CC column, Q4 values.",
+   "Error: the post-crisis peak was 13.74% (2010 Q2), not 13.3%. 13.27 is only the Q4 2010 value. 2026 Q1 reached 13.12%.",
+   "'About 7-8% in 2014-2022' overlooks 9.4% in 2020 Q4. 'mid-2026' is actually Q3 2026."
+  ],
+  "corrected_row": [
+   "Money",
+   "12.9%",
+   "",
+   "Seriously late credit card debt is back near its 2010 peak",
+   "12.9% of credit card balances were 90 or more days delinquent in the third quarter of 2026, up from about 7–8% in most years from 2014 to 2022 and close to the 13.7% peak in 2010, after the financial crisis. In 2003 it was about 9%.",
+   "NY Fed Consumer Credit Panel / Equifax",
+   "2026",
+   "t:2003:9.24,2006:9.66,2008:10.18,2010:13.27,2012:10.57,2014:7.31,2016:7.14,2018:7.77,2020:9.36,2022:7.67,2024:11.35,2025:12.7,2026:12.9",
+   "https://www.newyorkfed.org/microeconomics/hhdc",
+   "Credit card balances 90+ days delinquent, % (Q4; 2026 = Q3)"
+  ]
+ },
+ {
+  "title": "US grassland birds have declined by 43% since 1970",
+  "verdict": "fix",
+  "problems": [
+   "The USGS ScienceBase Pct_Change_Trajectory_All.csv (Grassland) matches every point. 2022 = -43.3% (95% CI -60 to -19).",
+   "Overstated: grassland birds are not clearly 'the hardest-hit' group. Aridland birds fell 41% (CI overlaps).",
+   "'Ducks and other wetland birds ... have increased' is uncertain: dabbling/diving ducks +24% (CI -22 to +101), waterbirds +16% (CI -11 to +52). Only geese and swans show a clear increase."
+  ],
+  "corrected_row": [
+   "Nature",
+   "−43%",
+   "",
+   "US grassland birds have declined by 43% since 1970",
+   "Birds of prairies and farmland, such as meadowlarks and bobolinks, are among the hardest-hit US bird groups as grasslands are converted; desert (aridland) birds fell a similar 41%. Across all North American birds, about 3 billion (29%) were lost between 1970 and 2017. Geese and swans, helped by wetland conservation, have increased.",
+   "State of the Birds 2025 (USGS / NABCI)",
+   "2022",
+   "t:1970:100,1975:94.1,1980:87.9,1985:80.1,1990:78.1,1995:79.3,2000:75.2,2005:74.5,2010:73.1,2015:68.3,2019:64.1,2022:56.7",
+   "https://www.usgs.gov/data/estimates-united-states-bird-trends-and-bird-group-relative-abundance-trajectories-1970-2022",
+   "US grassland bird abundance index (1970 = 100)"
+  ]
+ },
+ {
+  "title": "Alcohol death rate is 60% higher than in 2010",
+  "verdict": "ok",
+  "problems": [
+   "The KFF State Health Facts US rows match every point (7.6 in 2010 to 12.1 in 2024; 46,714 deaths; 2021 peak 14.4). 12.1/7.6 = +59%."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "More US adults have very low reading skills",
+  "verdict": "fix",
+  "problems": [
+   "IES press release confirms 19% (2017) and 28% (2023). The 18% for 2012/14 comes from a secondary (LEO) brief. It is consistent with NCES (no measurable change 2012/14 to 2017) but is not an NCES figure.",
+   "NAEP LTT age-13 reading verified: 1971 = 255, 2023 = 256, 2025 = 256.",
+   "Title overstatement: NCES calls Level 1 or below 'low-performing', not 'very low'."
+  ],
+  "corrected_row": [
+   "Education",
+   "28%",
+   "",
+   "More US adults have low reading skills",
+   "28% of Americans aged 16–65 read at the lowest levels measured in 2023 (Level 1 or below: they can handle only short, simple texts), up from 19% in 2017 and about 18% in 2012. Among 13-year-olds, reading scores on NAEP's long-term test are back to their 1971 level.",
+   "NCES (PIAAC)",
+   "2023",
+   "t:2012:18,2017:19,2023:28",
+   "https://ies.ed.gov/learn/press-release/u-s-adults-score-par-international-average-literacy-skills-below-international-average-numeracy-and",
+   "US adults 16–65 at PIAAC literacy Level 1 or below, %"
+  ]
+ },
+ {
+  "title": "About 1 in 11 adults is hit by identity theft each year",
+  "verdict": "fix",
+  "problems": [
+   "BJS confirms 23.9 million (9%) in 2021 and $16.4B. The 2012/2014 (7%), 2016 (10%) and 2018 (9%) figures match the BJS highlights. No newer ITS has been published.",
+   "Spin: 'up from about 7% in 2012 and 2014' cherry-picks. The share was 10% in 2016 and 9% in 2018. The 2021 ITS also used a redesigned questionnaire and added email and social media account misuse (about 2%), so the trend is not like-for-like.",
+   "'Personal information stolen' is inaccurate. The ITS counts misuse of existing accounts or of personal information, not data theft or breaches."
+  ],
+  "corrected_row": [
+   "Money",
+   "9%",
+   "",
+   "About 1 in 11 adults is hit by identity theft each year",
+   "About 24 million Americans 16 and older, or 9%, had an existing account misused or their personal information used for fraud in the 12 months before the 2021 survey. Victims lost $16.4 billion. The share has been 7–10% in every survey since 2012; the 2021 survey was redesigned, so years are not strictly comparable.",
+   "BJS (NCVS Identity Theft Supplement)",
+   "2021",
+   "t:2012:7,2014:7,2016:10,2018:9,2021:9",
+   "https://bjs.ojp.gov/library/publications/victims-identity-theft-2021",
+   "Persons 16+ who experienced identity theft in the past 12 months, %"
+  ]
+ },
+ {
+  "title": "Childhood obesity keeps climbing",
+  "verdict": "fix",
+  "problems": [
+   "Values are consistent with NCHS Health E-Stats and the MMWR QuickStats (13.9% in 1999-2000 to 21.1% in 2021-23). JAMA (2025) found a significant rise from 17.2% (2013-14), so 'keeps climbing' is supported.",
+   "The sourceUrl is the superseded 2017-18 E-Stat. Health E-Stat 112 (Feb 2026) covers through 2021-23."
+  ],
+  "corrected_row": [
+   "Health",
+   "21.1%",
+   "",
+   "Childhood obesity keeps climbing",
+   "About 1 in 5 children and teens aged 2 to 19 had obesity in 2021–23 (21.1%), up from 5.2% in 1971–74 and 13.9% in 1999–2000.",
+   "CDC NCHS",
+   "2023",
+   "t:1974:5.2,1980:5.5,1994:10,2000:13.9,2012:16.9,2023:21.1",
+   "https://www.cdc.gov/nchs/data/hestat/hestat112.htm",
+   "US children and teens (2–19) with obesity, %"
+  ]
+ },
+ {
+  "title": "Older adults' fall death rate has more than doubled since 1999",
+  "verdict": "fix",
+  "problems": [
+   "Verified: 29.4 (1999) and 61.6 (2016) per MMWR QuickStats; 47.0 (2007) per MMWR 67(18); 2018-2024 per the HP2030 IVP-08 table (78.1 in 2024); 43,020 deaths per the NCHS QuickStats table.",
+   "Missing caveat: part of the rise is a coding artifact. A peer-reviewed reanalysis (PMC6453323) estimates the 1999-2016 increase at +63% after adjusting for changes in death-certificate coding, versus +113% as reported."
+  ],
+  "corrected_row": [
+   "Safety",
+   "78",
+   "per 100k",
+   "Older adults' fall death rate has more than doubled since 1999",
+   "Even after adjusting for the population getting older, adults 65+ die from falls at about 78 per 100,000, up from 29 in 1999. 43,020 older Americans died from falls in 2024. Part of the rise reflects changes in how deaths are coded: one study put the 1999–2016 increase at about 63% after adjusting for this, rather than 110%.",
+   "CDC NCHS",
+   "2024",
+   "t:1999:29.4,2007:47,2016:61.6,2018:64.4,2019:66.3,2020:69.4,2021:78,2022:76.9,2023:78.2,2024:78.1",
+   "https://odphp.health.gov/healthypeople/objectives-and-data/browse-objectives/injury-prevention/reduce-fall-related-deaths-among-older-adults-ivp-08/data",
+   "Unintentional fall deaths per 100k adults 65+ (age-adjusted)"
+  ]
+ },
+ {
+  "title": "Severe obesity is 10 times as common as in 1960",
+  "verdict": "fix",
+  "problems": [
+   "Mixes measures: the earlier points are age-adjusted (Health E-Stat), but 9.4% is the unadjusted 2021-23 figure. The age-adjusted 2021-23 value is 9.7% (NCHS Data Brief 508 and Health E-Stat 111).",
+   "The sourceUrl is the superseded 2017-18 E-Stat."
+  ],
+  "corrected_row": [
+   "Health",
+   "9.7%",
+   "",
+   "Severe obesity is 10 times as common as in 1960",
+   "About 1 in 10 adults had severe obesity (BMI of 40 or more) in 2021–23, up from fewer than 1 in 100 in 1960–62. Age-adjusted; surveys before 1988 covered ages 20–74.",
+   "CDC NCHS",
+   "2023",
+   "t:1962:0.9,1974:1.3,1980:1.4,1994:2.8,2008:5.7,2023:9.7",
+   "https://www.cdc.gov/nchs/data/hestat/hestat111.htm",
+   "US adults with severe obesity (BMI 40+), %, age-adjusted"
+  ]
+ },
+ {
+  "title": "Diagnosed diabetes: 1.6 million in 1958, 29 million now",
+  "verdict": "fix",
+  "problems": [
+   "1958 1.58M and 2015 23.35M (0.93% to 7.40%) match CDC 'Long-term Trends in Diabetes' (2017). 29.1M (2023) matches the current CDC National Diabetes Statistics Report.",
+   "Splices two publications (NHIS-based trend to 2015, then NDSR 2023).",
+   "Spin: the 18-fold rise is framed as pure growth. Part of it reflects an older population, more testing, and the 1997 lowering of the diagnostic fasting-glucose threshold (140 to 126 mg/dL). About 11 million more adults have undiagnosed diabetes.",
+   "The sourceUrl covers only 1958-2015, but the big number comes from NDSR."
+  ],
+  "corrected_row": [
+   "Health",
+   "29.1M",
+   "",
+   "Diagnosed diabetes: 1.6 million in 1958, 29 million now",
+   "Diagnosed diabetes grew about 18-fold since 1958, far faster than the population, which roughly doubled. Part of the rise reflects an older population, more testing and a lower diagnostic threshold adopted in 1997. Another 11 million people have diabetes but have not been diagnosed.",
+   "CDC",
+   "2023",
+   "t:1958:1.58,1975:4.78,1990:6.21,2000:12.05,2015:23.35,2023:29.1",
+   "https://www.cdc.gov/diabetes/php/data-research/index.html",
+   "Americans with diagnosed diabetes, millions"
+  ]
+ },
+ {
+  "title": "Heat waves in big US cities nearly tripled since the 1960s",
+  "verdict": "ok",
+  "problems": [
+   "The EPA heat_waves_fig-1.csv matches: 2.172 (1960s) to 6.293 (2020s). 2.9x supports 'nearly tripled'. Caveat: the 2020s average covers only 2020-2023, and the live EPA page is gone, so the Jan 2025 snapshot URL is appropriate."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Public college tuition is 4 times 1963's, after inflation",
+  "verdict": "fix",
+  "problems": [
+   "NCES Digest Table 330.10 (d24), public 4-year tuition and fees, constant 2023-24 dollars, matches every point. No d25 table exists yet.",
+   "Omission: real tuition peaked in 2013-14 ($10,951) and has fallen about 10% since, as the chart shows. The description should say so. These are sticker prices, not net of grants."
+  ],
+  "corrected_row": [
+   "Education",
+   "$9,872",
+   "a year",
+   "Public college tuition is 4 times 1963's, after inflation",
+   "In-state tuition and fees at public 4-year colleges averaged $9,872 in 2023-24, up from $2,442 in 1963-64 after inflation. That is about 10% below the 2013-14 peak of $10,951. These are sticker prices, before grants.",
+   "NCES Digest of Education Statistics",
+   "2024",
+   "t:1964:2442,1984:3491,1994:5370,2004:7630,2014:10951,2024:9872",
+   "https://nces.ed.gov/programs/digest/d24/tables/dt24_330.10.asp",
+   "Public 4-year tuition and fees, constant 2023-24 dollars"
+  ]
+ },
+ {
+  "title": "1 in 5 adults sleep 5 hours or less a night",
+  "verdict": "ok",
+  "problems": [
+   "The Gallup table matches: 3 (1942), 14 (1990), 16 (2001), 14 (2013), 20 (2023). Minor: these are self-reports, and the title states as fact what adults 'say' about their sleep."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Water in the giant Ogallala aquifer keeps dropping",
+  "verdict": "fix",
+  "problems": [
+   "Verified: -9.9 (1980), -11.9 (2000), -15.4 (2013) from the USGS HPWLMS table; -16.5 (2019) and storage loss of 286.4 of about 3,197 million acre-feet (about 9%) from SIR 2023-5143.",
+   "The title 'keeps dropping' is not supported by the latest data. The area-weighted average was -16.8 ft in 2017 (SIR 2022-5080) and rose 0.1 ft from 2017 to 2019. Adding the 2017 point shows this.",
+   "'A tenth of the water is gone' should be about 9%.",
+   "The average hides big local declines: up to 262 ft at individual wells by 2017."
+  ],
+  "corrected_row": [
+   "Planet",
+   "−16.5 ft",
+   "",
+   "Water in the giant Ogallala aquifer has dropped 16.5 feet since 1950",
+   "Under parts of 8 Plains states, the water table fell 16.5 feet on average from about 1950 to 2019, and about 9% of the recoverable water is gone. The average rose slightly from 2017 to 2019, but some wells had dropped more than 200 feet.",
+   "USGS",
+   "2019",
+   "t:1950:0,1980:-9.9,2000:-11.9,2013:-15.4,2017:-16.8,2019:-16.5",
+   "https://pubs.usgs.gov/publication/sir20235143",
+   "High Plains (Ogallala) aquifer water level vs about 1950, feet (area-weighted average)"
+  ]
+ },
+ {
+  "title": "A key US glacier lost ice equal to 50 meters of water",
+  "verdict": "fix",
+  "problems": [
+   "The EPA glaciers_fig-2.csv matches every point. 1.97 (1960) to -47.65 (2023) = -49.6, so '-50 m' is fair only when measured from 1960. The chart label says 'vs 1965', where the last point is -47.65.",
+   "Not latest: USGS has published 2024 and 2025 benchmark-glacier results, and 2025 was South Cascade's largest annual loss since 1958. The chart should be extended from the USGS Benchmark Glacier data release (values not verified here)."
+  ],
+  "corrected_row": [
+   "Climate",
+   "−50 m",
+   "",
+   "A key US glacier lost ice equal to 50 meters of water",
+   "Washington's South Cascade Glacier, tracked by USGS since the late 1950s, lost ice equal to about 50 meters of water between 1960 and 2023. In 2025 it had its biggest one-year loss on record.",
+   "USGS via EPA",
+   "2023",
+   "t:1960:1.97,1970:-4.38,1990:-16.9,2000:-24.21,2010:-34.72,2023:-47.65",
+   "https://19january2025snapshot.epa.gov/climate-indicators/climate-change-indicators-glaciers",
+   "South Cascade Glacier (WA) cumulative mass balance vs 1965, meters of water equivalent"
+  ]
+ },
+ {
+  "title": "Fewer men in their prime are working or job hunting",
+  "verdict": "ok",
+  "problems": [
+   "The FRED LRAC25MAUSA156S CSV matches every point (97.43 in 1955 to 89.33 in 2024). Annual 2025 is not yet available."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Solar panels cost 99.9% less than in 1976",
+  "verdict": "ok",
+  "problems": [
+   "The OWID solar-pv-prices CSV (World) matches every point (99.6 in 1976 to 0.120 in 2025). -99.88% rounds to -99.9%."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer people need treatment for neglected tropical diseases",
+  "verdict": "ok",
+  "problems": [
+   "The WHO GHO SDGNTDTREATMENT API matches every point. The WHO 2026 NTD report summary confirms 1.41B, -36% and 63 countries by June 2026."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Girls finishing lower secondary school",
+  "verdict": "ok",
+  "problems": [
+   "World Bank SE.SEC.CMPT.LO.FE.ZS (WLD) matches every point (54.98 in 1994 to 77.97 in 2024; 2021 = 78.09, so the latest is flat). The parity claim is supported by the secondary GER GPI of 0.99 since 2014."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer young women were married as children",
+  "verdict": "ok",
+  "problems": [
+   "The UNICEF SDMX global value for 2025 is 18.468%, which matches. Caveats: it is based on surveys from 2016-25 covering 82% of the population, so it is not a 2025 measurement. The 2008 (25%) and 2018 (21%) points are approximate dates from UNICEF press releases.",
+   "The sourceUrl blocks automated fetches (403), but it is the correct UNICEF 2023 report page."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Food available per person is up 38% since 1961",
+  "verdict": "ok",
+  "problems": [
+   "The OWID daily-per-capita-caloric-supply CSV (World) matches every point (2183.8 to 3013.3). +38% is correct. Caveat: FAO's methodology changes at 2009/2010."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer people can't afford a healthy diet, but it is still about 1 in 3",
+  "verdict": "fix",
+  "problems": [
+   "The chart does not match the cited source. SOFI 2026 (FAO release) reports 2.97B (37.4%) in 2021 and 2.69B (32.7%) in 2025. The card's 2024 = 31.9% and 2022 = 33.5% come from an earlier SOFI vintage; SOFI revises the whole series each year.",
+   "The latest year is 2025, not 2024.",
+   "Corrected chart uses only the two points published in the release. Rebuild the full series from the SOFI 2026 annex table."
+  ],
+  "corrected_row": [
+   "Food",
+   "32.7%",
+   "",
+   "Fewer people can't afford a healthy diet, but it is still about 1 in 3",
+   "2.69 billion people, or 32.7% of the world's population, could not afford a healthy diet in 2025, down from 2.97 billion (37.4%) in 2021. In Africa the share is rising and reached 66.6%.",
+   "UN SOFI 2026",
+   "2025",
+   "t:2021:37.4,2025:32.7",
+   "https://www.fao.org/newsroom/detail/un-report--global-hunger-levels-ease-for-third-consecutive-year-as-regional-disparities-persist/en",
+   "Population unable to afford a healthy diet, %"
+  ]
+ },
+ {
+  "title": "Measles deaths are down nearly 90% since 2000",
+  "verdict": "fix",
+  "problems": [
+   "Outdated: on 27 Nov 2026 WHO released 2025 estimates. Deaths were about 72,000 (71,631) in 2025, -91% from a revised 769,241 in 2000, the lowest of any year. Infections were about 9.8 million in 2025, down from 11M in 2024. Coverage was 84% first dose and 77% second.",
+   "The '11 million cases ... more than before the pandemic' sentence no longer reflects the latest year.",
+   "WHO revises the whole series each year. The corrected chart uses only the two published 2026-vintage points; rebuild 2001-2024 from the WHO 2026 report."
+  ],
+  "corrected_row": [
+   "Health",
+   "−91%",
+   "",
+   "Measles deaths are down about 90% since 2000",
+   "An estimated 72,000 people, mostly young children, died of measles in 2025, the fewest on record and down from about 769,000 in 2000. But only 84% of children get a first dose and 77% a second, short of the 95% needed to stop spread, and some countries, including the US, have lost their measles-elimination status.",
+   "WHO",
+   "2025",
+   "t:2000:769,2025:72",
+   "https://paho.org/en/news/30-11-2026-historic-low-measles-deaths-immunization-gaps-threaten-progress",
+   "Estimated measles deaths worldwide, thousands"
+  ]
+ },
+ {
+  "title": "Tracked wildlife populations shrank 73% on average since 1970",
+  "verdict": "ok",
+  "problems": [
+   "Living Planet Report 2026 confirms -73% (1970-2022) and 35,803 populations. The OWID global-living-planet-index CSV matches every chart point (0.7985, 0.6162, 0.4583, 0.3333, 0.2677). 95% CI for 2022: 21.7-32.7.",
+   "The neutrality wording is good. Optional: say that about half of populations were stable or increasing (43% increased)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Adults with obesity",
+  "verdict": "fix",
+  "problems": [
+   "(World row; the US row has the same title.) Big number and chart mismatch. 16.2% and '12.1% in 2012' are SOFI 2026 figures, but the chart is the WHO crude 18+ series via OWID, which gives 16.4% in 2024 and 12.0% in 2012.",
+   "Corrected to the charted series, which was verified against the OWID CSV."
+  ],
+  "corrected_row": [
+   "Health",
+   "16.4%",
+   "",
+   "Adults with obesity",
+   "Up from 12.0% in 2012 and 5.0% in 1980.",
+   "WHO via Our World in Data",
+   "2024",
+   "t:1980:5,1990:6.1,2000:8.3,2010:11.3,2020:14.8,2024:16.4",
+   "https://ourworldindata.org/grapher/share-of-adults-defined-as-obese",
+   "Adults (18+) with obesity worldwide, % (crude)"
+  ]
+ },
+ {
+  "title": "Share of people in food-crisis countries facing acute hunger has doubled since 2016",
+  "verdict": "ok",
+  "problems": [
+   "Checked against the GRFC 2026 PDF (Fig 2.7 and 2.19 labels by x-position, plus key findings): 2016 11.3; 2020 21.1; 2021 21.3; 2022 22.7; 2023 21.4; 2024 22.7; 2025 22.9. Also 266M (265.7) in 47 countries. The 2022-2024 order is confirmed. The EU K4P summary says 22.3% for 2024, but the report itself says 22.7%.",
+   "Caveat to consider adding: the number of countries analysed varies (48-59) and fell to 47 in 2025 because of funding cuts. GRFC itself warns that trends need careful interpretation."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Dengue cases hit a record",
+  "verdict": "fix",
+  "problems": [
+   "WHO's fact sheet confirms 505,430 (2000) to 14.6M (2024), a record. A 2026 WHO update confirms 2025 was much lower (4.4M by end of August vs 12.7M in 2024).",
+   "The sourceUrl (a 2005 review) supports only the 1950s/1990s decade averages, not the big number.",
+   "Spin risk: the 1950s point reflects about 9 reporting countries vs 100+ today, so much of the long-run rise is wider surveillance. Say so."
+  ],
+  "corrected_row": [
+   "Health",
+   "14.6M",
+   "cases",
+   "Dengue cases hit a record",
+   "14.6 million cases were reported to WHO in 2024, a record, up from about 505,000 in 2000. Reports fell sharply in 2025. Part of the long-run rise reflects wider reporting: 9 countries reported dengue in the 1950s, compared with more than 100 today.",
+   "WHO",
+   "2024",
+   "t:1955:0.0009,1995:0.51,2000:0.51,2019:5.2,2024:14.6",
+   "https://www.who.int/news-room/fact-sheets/detail/dengue-and-severe-dengue",
+   "Dengue cases reported to WHO, millions per year"
+  ]
+ },
+ {
+  "title": "Methane in the air hit a record",
+  "verdict": "ok",
+  "problems": [
+   "The OWID long-run-methane-concentration CSV matches: 726.8, 784.47, 907, 1657.38, 1798.98, 1936.0 (2025). Minor: pre-1984 values are ice-core reconstructions (EPA compilation), so the source could read 'NOAA / EPA (ice cores)'."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Nitrous oxide in the air hit a record",
+  "verdict": "fix",
+  "problems": [
+   "Chart verified: EPA fig-3 CSV (EPICA 268.7/266.5/284.5; Cape Grim 300.93/314.84) and the OWID NOAA 2025 annual mean of 338.876. +26% is correct.",
+   "Inaccurate: 'this gas, mostly from fertilizer and manure'. Most N2O emissions are natural (soils, oceans). The increase comes mostly from agriculture."
+  ],
+  "corrected_row": [
+   "Climate",
+   "339 ppb",
+   "",
+   "Nitrous oxide in the air hit a record",
+   "This heat-trapping gas is about 26% above its level before 1800. Most of the rise comes from farming, especially nitrogen fertilizer and manure.",
+   "NOAA / EPA",
+   "2025",
+   "t:1745:268.7,1821:266.5,1937:284.5,1980:300.9,2000:314.8,2025:338.9",
+   "https://ourworldindata.org/grapher/global-nitrous-oxide-concentration",
+   "Nitrous oxide in the air, parts per billion"
+  ]
+ },
+ {
+  "title": "June snow cover in the north shrank by about 40%",
+  "verdict": "fix",
+  "problems": [
+   "Decade averages recomputed from the Rutgers monthly table: 11.63 (1967-76, 9 yrs), 11.55, 9.51, 9.35, 6.30, 6.60. -43% is correct.",
+   "The sourceUrl returns a 301 redirect to an http:// URL. The https 190km path works and is the same table.",
+   "Caveat: the early record is noisy (1968 = 7.95, 1969 missing)."
+  ],
+  "corrected_row": [
+   "Climate",
+   "−43%",
+   "",
+   "June snow cover in the north shrank by about 40%",
+   "June snow in the Northern Hemisphere averaged 6.6 million km² in the last decade, down from 11.6 million in 1967–76.",
+   "Rutgers Global Snow Lab",
+   "2026",
+   "t:1971:11.6,1981:11.6,1991:9.5,2001:9.4,2011:6.3,2021:6.6",
+   "https://climate.rutgers.edu/snowcover/190km/table_area.php?ui_set=1",
+   "Northern Hemisphere June snow cover, million km² (10-year averages)"
+  ]
+ }
+]

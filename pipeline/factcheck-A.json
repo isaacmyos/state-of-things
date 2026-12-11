@@ -1,0 +1,777 @@
+[
+ {
+  "title": "Prime-age employment is near a record high",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED LNS12300060 annual averages (all 10 points match; 2000 = 81.46 is the series high). 2025 uses Jan-Sep+Nov (Oct 2025 not published)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Typical full-time pay is up 18% since 1980, after inflation",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED LES1252881600Q (all points match). Note: 2025 average has only 3 quarters (Q4 2025 not published)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "US output per person has quadrupled since 1950",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED A939RX0Q048SBEA; 70,020/16,206 = 4.3x."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Coal mining is 97% less deadly than in 1907",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs MSHA 'Coal Fatalities for 1900 Through 2025' table; every rate recomputed (1907 = 476, also the highest-rate year; 2025 = 12.9). Single-year rates are noisy (2020 = 7.9)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "New cars' fuel economy has doubled since 1975",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs EPA-420-R-26-001 Table 2.1 (all points match; MY2024 27.2 is the record among final years)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "High school dropout rate fell to a record low",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs NCES Digest 2023 table 219.70 (all points match). No newer edition of the table is online (d24/d25 return 404); NCES COE indicator also ends in 2022 (5.3% on the ACS basis)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Teen drinking has fallen by nearly half since 2000",
+  "verdict": "fix",
+  "problems": [
+   "Chart had only 3 points (2000, 2024, 2025). Intermediate Monitoring the Future values verified: 2000-2019 from NCES Digest 2019 table 232.90 (past-12-month alcohol, grade 12); 2022 51.9, 2023 45.7 from NIDA's 2023 release; 2024 41.7 (MTF 2024 results). 2025 = 41% confirmed in the NIDA Dec 2025 release at the given URL.",
+   "Caveat: MTF changed its sampling design in 2024, and 2020-21 were pandemic-disrupted. The decline is steady in any case."
+  ],
+  "corrected_row": [
+   "Youth",
+   "41%",
+   "",
+   "Teen drinking has fallen by nearly half since 2000",
+   "41% of high school seniors drank alcohol in the past year in 2025, down from 73% in 2000.",
+   "NIDA / Monitoring the Future",
+   "2025",
+   "t:2000:73.2,2005:68.6,2010:65.2,2015:58.2,2019:52.1,2022:51.9,2023:45.7,2024:41.7,2025:41",
+   "https://nida.nih.gov/news-events/news-releases/2025/12/reported-use-of-most-drugs-remains-low-among-us-teens",
+   "12th graders who drank alcohol in the past 12 months, %"
+  ]
+ },
+ {
+  "title": "Food takes a much smaller share of income than in 1960",
+  "verdict": "fix",
+  "problems": [
+   "Chart mixed two ERS vintages: 1960/2000/2018 came from a retired 2019-vintage series, 2025 from the current one. In the current ERS Food Expenditure Series (normalized-food-expenditures CSV, updated 11/19/2026) 2018 is 10.22, not 9.7, and the series starts in 1997.",
+   "With one vintage, the change is modest (10.4% in 1997 to 9.7% in 2025, roughly flat since 2000). The 1960 comparison ('about 17%') can't be charted from a current ERS table. Corrected row uses the current vintage only. Consider cutting if a long-run single-vintage series can't be found."
+  ],
+  "corrected_row": [
+   "Food",
+   "9.7%",
+   "",
+   "Food takes a slightly smaller share of income than in the 1990s",
+   "Americans spent 9.7% of disposable income on food in 2025, down from 10.4% in 1997.",
+   "USDA ERS",
+   "2025",
+   "t:1997:10.4,2000:9.9,2005:9.9,2010:9.6,2015:10.2,2019:10.1,2020:9.3,2023:9.9,2025:9.7",
+   "https://www.ers.usda.gov/data-products/ag-and-food-statistics-charting-the-essentials/food-prices-and-spending",
+   "Share of disposable personal income spent on food, %"
+  ]
+ },
+ {
+  "title": "Mortgage delinquency is near a record low",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED DRSFRMACBS annual averages (all 11 points match). Series starts in 1991, so 'record' means since 1991; 2004-05 low 1.55."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Debt payments take a smaller bite of household income",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED TDSP (all points match). Note the ratio has risen since the 2021 low (9.8), but it is still well below 2007."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Home broadband went from rare to nearly universal",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WDI IT.NET.BBND.P2 (all match).",
+   "Title overstates: the chart shows subscriptions per 100 people, not household coverage. ITU counts all fixed subscriptions (not only homes), so '(about one per household)' and 'nearly universal' aren't supported by the charted data."
+  ],
+  "corrected_row": [
+   "Tech",
+   "38.9",
+   "per 100",
+   "Fixed broadband subscriptions grew fifteenfold since 2000",
+   "There were 38.9 fixed broadband subscriptions per 100 Americans in 2024, up from 2.5 in 2000.",
+   "ITU via World Bank",
+   "2024",
+   "t:2000:2.5,2003:9.6,2006:20.2,2009:26.0,2012:29.2,2015:31.3,2018:33.1,2021:37.0,2024:38.9",
+   "https://data.worldbank.org/indicator/IT.NET.BBND.P2?locations=US",
+   "Fixed broadband subscriptions per 100 people, US"
+  ]
+ },
+ {
+  "title": "The US economy uses far less energy per dollar",
+  "verdict": "fix",
+  "problems": [
+   "Rounding: 1 − 4.17/6.72 = 37.9%, which rounds to 38%, not 37%. All chart points verified vs WDI EG.EGY.PRIM.PP.KD (MJ per 2021 PPP $); 2022 is the latest value."
+  ],
+  "corrected_row": [
+   "Energy",
+   "−38%",
+   "",
+   "The US economy uses far less energy per dollar",
+   "The US used 4.17 megajoules of energy per dollar of GDP in 2022, down 38% from 6.72 in 2000.",
+   "IEA / UN via World Bank",
+   "2022",
+   "t:2000:6.72,2004:6.23,2008:5.65,2012:5.13,2016:4.75,2019:4.51,2020:4.27,2022:4.17",
+   "https://data.worldbank.org/indicator/EG.EGY.PRIM.PP.KD?locations=US",
+   "Primary energy per unit of GDP, MJ per 2021 PPP dollar, US"
+  ]
+ },
+ {
+  "title": "A smaller share of health spending comes out of pocket",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.XPD.OOPC.CH.ZS; 2023 latest (10.93)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Prices are 26% higher than in 2019",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED CPIAUCSL annual averages; 2019→2025 +25.9%, 2013→2019 +9.7%. 2025 average has 11 months (no Oct 2025 CPI)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Grocery prices are up 30% since 2019",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED CUUR0000SAF11; 2019→2025 +29.6%; 2015→2019 flat (242.3→241.8)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Child care prices rose nearly twice as fast as inflation",
+  "verdict": "fix",
+  "problems": [
+   "Chart error: the 2015 point (283.1) is the 2016 annual average. BLS monthly data for CUUR0000SEEB03 give a 2015 average of 275.4. All other points verified against BLS data.bls.gov; +274% (386.4/103.2) and all-items +136% (CPI-U NSA 136.19 → 321.94) are correct."
+  ],
+  "corrected_row": [
+   "Family",
+   "+274%",
+   "",
+   "Child care prices rose nearly twice as fast as inflation",
+   "The price index for day care and preschool rose 274% from 1991 to 2025, versus 136% for all consumer prices.",
+   "BLS",
+   "2025",
+   "t:1991:103.2,1995:124.5,2000:156.3,2005:195.4,2010:240.4,2015:275.4,2020:311.9,2025:386.4",
+   "https://data.bls.gov/timeseries/CUUR0000SEEB03",
+   "CPI for day care and preschool (Dec 1990 = 100), annual average"
+  ]
+ },
+ {
+  "title": "Renters who are cost-burdened hit a record",
+  "verdict": "fix",
+  "problems": [
+   "Figures verified: 2024 22.7M (49%) from JCHS America's Rental Housing 2026; that report also states +2.3M since 2019 and +7.9M since 2001, consistent with 20.4M and 14.8M. The derived 2019/2001/2022 values are within rounding.",
+   "The sourceUrl was the Dec 2024 blog about 2023 data (22.6M), which doesn't show the 2024 headline figure. Switched to the JCHS 2026 takeaways post (shows 22.7M in 2024 and ~15M in 2001). jchs.harvard.edu blocks scripted requests; the page was confirmed via search.",
+   "Minor: the 2026 report implies 2023 ≈ 22.5M (22.7 − 0.17), against 22.6M in the older blog. Rounding-level only."
+  ],
+  "corrected_row": [
+   "Housing",
+   "22.7M",
+   "",
+   "Renters who are cost-burdened hit a record",
+   "22.7 million renter households, 49% of all renters, spent over 30% of income on rent and utilities in 2024, up from 14.8 million in 2001.",
+   "Harvard JCHS (Census ACS)",
+   "2024",
+   "t:2001:14.8,2019:20.4,2022:22.4,2023:22.6,2024:22.7",
+   "https://jchs.harvard.edu/blog/six-takeaways-americas-rental-housing-2026",
+   "Cost-burdened renter households, millions"
+  ]
+ },
+ {
+  "title": "Americans save less of their income than in the 1970s",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs FRED PSAVERT (all points match)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Depression rose 60% in a decade",
+  "verdict": "fix",
+  "problems": [
+   "All values verified in NCHS Data Brief 527 (8.2, 7.3, 8.3, 13.1; teens 19.2).",
+   "Missing caveat: the whole increase comes in the 2021–23 cycle, when NHANES changed the PHQ-9 administration mode to audio computer-assisted self-interview (stated in the brief's methods). The description now notes this. Consider softening the title to 'Depression symptoms rose to 13% from 8% a decade earlier'."
+  ],
+  "corrected_row": [
+   "Health",
+   "13.1%",
+   "",
+   "Depression rose 60% in a decade",
+   "13.1% of Americans 12 and older had depression symptoms in 2021–2023, up from 8.2% in 2013–2014. Teens had the highest rate (19.2%). The 2021–2023 survey switched these questions to private self-interview.",
+   "CDC NCHS",
+   "2023",
+   "t:2014:8.2,2016:7.3,2020:8.3,2023:13.1",
+   "https://www.cdc.gov/nchs/products/databriefs/db527.htm",
+   "People 12+ with depression in the past 2 weeks (PHQ-9 ≥ 10), %"
+  ]
+ },
+ {
+  "title": "Fewer kindergartners are fully vaccinated against measles",
+  "verdict": "ok",
+  "problems": [
+   "Verified: 2025–26 92.4% and record exemptions 4.2% (AP/Axios/CIDRAP on CDC Aug 17 2026 data); 2019–20 95.2%; 2024–25 92.5% (CDC SchoolVaxView); 2023–24 92.7% and 2022–23 93.1% (MMWR). The 2021–22 value of 93.0% is consistent with MMWR's stated 92.7–93.1% range across vaccines, and 2020–21 with CDC's 'down to ~94%'. Those two were not seen as exact MMR figures."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Heat deaths more than doubled since 1999",
+  "verdict": "fix",
+  "problems": [
+   "1999 (1,069), 2004 low (311) and 2023 (2,325) confirmed from Howard et al., JAMA 2024. 2024 (2,391) confirmed in MMWR QuickStats 75(34) (ICD-10 X30, T67, P81.0, underlying or contributing).",
+   "The 2023 JAMA value used provisional data. Later CDC figures (reported by ABC) put 2023 at ~2,415 and 2024 slightly lower. Charting JAMA-2023 next to QuickStats-2024 shows a 2023→2024 rise that may be an artifact of mixing sources, so the 2023 point was removed.",
+   "Caveat worth adding: part of the long-run rise reflects better recording of heat on death certificates. The cdc.gov MMWR page could not be fetched here (permission timeout and curl 403); its content was confirmed via search."
+  ],
+  "corrected_row": [
+   "Climate",
+   "2,391",
+   "",
+   "Heat deaths more than doubled since 1999",
+   "2,391 deaths in 2024 listed heat as a cause, up from 1,069 in 1999 and a low of 311 in 2004.",
+   "CDC NCHS",
+   "2024",
+   "t:1999:1069,2004:311,2024:2391",
+   "https://www.cdc.gov/mmwr/volumes/75/wr/mm7534a3.htm",
+   "Heat-related deaths per year (underlying or contributing cause)"
+  ]
+ },
+ {
+  "title": "Young adults' homeownership is below its 2004 peak",
+  "verdict": "cut",
+  "problems": [
+   "Values verified vs Census HVS histtab19 (all match), but over the charted span the rate is flat: 37.4% in 1994 vs 37.1% in 2025. The 'bad' framing rests entirely on the 2004 housing-bubble peak (43.1), which many would call an unsustainable high. That's a contested baseline, and the mood isn't supported by the chart's start-to-end direction."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Wildfires burn over twice the land they did 30 years ago",
+  "verdict": "ok",
+  "problems": [
+   "Verified: all four 10-year averages recomputed from the NIFC 1983–2025 table (2.936, 5.478, 6.992, 7.054M). 7.05/2.94 = 2.4x. Note the 2016–25 average is about equal to 2006–15, so the rise is concentrated before ~2010."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer Americans say most people can be trusted",
+  "verdict": "fix",
+  "problems": [
+   "Stale: the OWID series stops at 2018 (last updated Mar 2022), but GSS 2022 and 2024 waves are public.",
+   "Recomputed from the GSS 1972–2024 cumulative file (gss7224_r3a) with one weight throughout (WTSSPS, NORC's current recommended weight; 'depends' kept in the denominator as OWID does). Results: 2022 = 26.2%, 2024 = 24.8%. The old weight reproduces OWID's 2018 value exactly (31.83), and WTSSPS gives 33.9 for 2018, matching Pew's '34% in 2018'.",
+   "Caveat: 2021+ waves used web/multimode collection. The direction is consistent with the pre-2020 decline."
+  ],
+  "corrected_row": [
+   "Society",
+   "25%",
+   "",
+   "Fewer Americans say most people can be trusted",
+   "25% of adults said most people can be trusted in 2024, down from 47% in 1972. Since 2021 the survey has been run partly online, which may affect comparisons.",
+   "General Social Survey (NORC)",
+   "2024",
+   "t:1972:46.6,1980:42.7,1990:37.6,2000:35.1,2010:32.1,2018:33.9,2022:26.2,2024:24.8",
+   "https://gssdataexplorer.norc.org/variables/441/vshow",
+   "Adults who say 'most people can be trusted', % (GSS, weighted)"
+  ]
+ },
+ {
+  "title": "US teens' math score fell to its lowest on record",
+  "verdict": "fix",
+  "problems": [
+   "Values verified via OWID's PISA dataset (OECD 2026): US math 462.8 (2025) vs 464.9 (2022); reading 489.5 vs 505.4 (2018).",
+   "Overstated: OECD's US country note says 2025 math was 'about the same as in 2022' (the 2-point difference is not significant). It also says the US did not meet PISA sampling standards in 2025 (response rates and exclusions), so OECD advises caution. Title and description adjusted.",
+   "Near-duplicate of the OECD-average PISA stat, which also shows 463. Consider keeping only one."
+  ],
+  "corrected_row": [
+   "Education",
+   "463",
+   "",
+   "US teens' math scores are near their lowest on record",
+   "American 15-year-olds averaged 463 in PISA math in 2025, about the same as in 2022 and down from 483 in 2003. Reading fell to 490 from 505 in 2018. The US missed PISA's sampling standards in 2025.",
+   "OECD PISA",
+   "2025",
+   "t:2003:483,2006:474,2009:487,2012:481,2015:470,2018:478,2022:465,2025:463",
+   "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en.html",
+   "Average PISA mathematics score, United States"
+  ]
+ },
+ {
+  "title": "Average income per person has tripled since 1960",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WDI NY.GDP.PCAP.KD (2025 = 12,130.7; 1960 = 3,666.6; 3.3x).",
+   "The title said 'Average income' but the series is GDP per capita (output, not income). Retitled to match the description and the US stat."
+  ],
+  "corrected_row": [
+   "Money",
+   "$12,131",
+   "",
+   "World output per person has tripled since 1960",
+   "World GDP per person was $12,131 in 2025 (in 2015 dollars, adjusted for inflation), up from $3,667 in 1960.",
+   "World Bank",
+   "2025",
+   "t:1960:3667,1970:4964,1980:5980,1990:6804,2000:7880,2010:9322,2020:10575,2025:12131",
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD?locations=1W",
+   "World GDP per person, constant 2015 US$"
+  ]
+ },
+ {
+  "title": "Teen birth rate worldwide fell by more than half",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SP.ADO.TFRT (all points match; −58%)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "College enrollment worldwide nearly quadrupled",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SE.TER.ENRR (all match; 3.8x). Note: it's the gross enrollment *ratio* that nearly quadrupled, not the count. Consider 'College enrollment rate' in the title."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Adults' average schooling has grown ninefold since 1900",
+  "verdict": "fix",
+  "problems": [
+   "Formatting bug: bigNumber '8.8 yrs' plus unit 'yrs' renders as '8.8 yrs yrs'.",
+   "OWID's metadata for this chart says 'data for the years before 2015 are estimates, while data from 2015 onwards are projections' (Barro-Lee/Lee-Lee, ages 15–64). The 2020 headline value (8.84) is a projection made from 2010 data. Corrected row ends at the last estimate (2010 = 8.15; 8.1x 1900)."
+  ],
+  "corrected_row": [
+   "Education",
+   "8.1 yrs",
+   "",
+   "Adults' average schooling grew eightfold from 1900 to 2010",
+   "People aged 15–64 had 8.1 years of schooling on average in 2010, up from 1.0 year in 1900 and 4.3 in 1970. Later figures are projections.",
+   "Barro-Lee via OWID",
+   "2010",
+   "t:1900:1.01,1930:2.02,1950:3.03,1970:4.32,1990:6.17,2000:7.28,2010:8.15",
+   "https://ourworldindata.org/grapher/mean-years-of-schooling-long-run",
+   "Average years of schooling, ages 15–64, world"
+  ]
+ },
+ {
+  "title": "Girls now attend secondary school about as often as boys",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WDI SE.ENR.SECO.FM.ZS (0.989 in 2020, latest).",
+   "Wording: the GPI is a ratio of gross enrollment *rates*, not a head count, so '99 girls per 100 boys in school' is inaccurate (more boys than girls are born)."
+  ],
+  "corrected_row": [
+   "Rights",
+   "0.99",
+   "",
+   "Girls now attend secondary school about as often as boys",
+   "Girls' secondary enrollment rate was 99% of boys' in 2020, up from 76% in 1970.",
+   "UNESCO via World Bank",
+   "2020",
+   "t:1970:0.76,1980:0.82,1990:0.84,2000:0.92,2010:0.97,2020:0.99",
+   "https://data.worldbank.org/indicator/SE.ENR.SECO.FM.ZS?locations=1W",
+   "Gender parity index, secondary enrollment (1 = equal)"
+  ]
+ },
+ {
+  "title": "Most adults now have a bank or mobile-money account",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI FX.OWN.TOTL.ZS (all 5 Findex waves match)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Newborn death rate halved since 1990",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.DYN.NMRT (all match)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Risk of dying early from chronic disease fell",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.DYN.NCOM.ZS (2021 latest = 18.29)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Global suicide rate fell by a quarter",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.STA.SUIC.P5 (−27%)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Sulfur dioxide pollution fell by half since 1979",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs OWID/CEDS (World; 1979 = 141.0 is the series peak; 2022 latest; −48%).",
+   "Mood/chart mismatch: the chart started at 1950 (56.1), above which 2022 (73.5) is *higher*, so the 'good' stat worsens first-to-last. Dropped the 1950 point. Also note 2021–22 ticked up from 2020."
+  ],
+  "corrected_row": [
+   "Planet",
+   "−48%",
+   "",
+   "Sulfur dioxide pollution fell by half since 1979",
+   "Global SO₂ emissions were 73 million tonnes in 2022, down from a peak of 141 million in 1979.",
+   "CEDS via OWID",
+   "2022",
+   "t:1970:124.1,1979:141.0,1990:135.5,2000:107.8,2010:105.7,2020:69.6,2022:73.5",
+   "https://ourworldindata.org/grapher/so-emissions-by-world-region-in-million-tonnes",
+   "Global sulfur dioxide emissions, million tonnes"
+  ]
+ },
+ {
+  "title": "Child wasting fell by a quarter since 2000",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.STA.WAST.ZS (−25%)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Protected land keeps growing",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI ER.LND.PTLD.ZS (2025 = 16.51)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Mobile phones went from rare to nearly universal",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WDI IT.CEL.SETS.P2 (2025 = 111.5).",
+   "Title overstates: 112 subscriptions per 100 people reflects multiple SIMs and devices, not near-universal ownership (many people still have no phone). Retitled to what the data show."
+  ],
+  "corrected_row": [
+   "Tech",
+   "112 per 100",
+   "",
+   "Mobile subscriptions now outnumber people worldwide",
+   "There were 112 mobile subscriptions per 100 people in 2025, up from fewer than 1 in 1990.",
+   "ITU via World Bank",
+   "2025",
+   "t:1990:0.2,1995:1.6,2005:33.9,2010:76.6,2015:96.1,2020:104.8,2025:111.5",
+   "https://data.worldbank.org/indicator/IT.CEL.SETS.P2?locations=1W",
+   "Mobile phone subscriptions per 100 people, world"
+  ]
+ },
+ {
+  "title": "Terrorism deaths fell three-quarters from their 2014 peak",
+  "verdict": "cut",
+  "problems": [
+   "Values match OWID/GTD (now at /grapher/terrorism-deaths), but there are three problems.",
+   "(1) Mood/chart mismatch: the charted span starts in 2000 at 4,370 and ends in 2021 at 11,528, so the 'good' stat worsens over the span. The 'improvement' exists only from a cherry-picked 2014 peak.",
+   "(2) Stale: the public GTD ends in 2021, five years old.",
+   "(3) Much of the 2021 drop reflects the Taliban taking power in Afghanistan, after which its violence is no longer recorded as non-state terrorism. That's a classification change, and the interpretation is contested."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Access to essential health care keeps improving",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WHO GHO UHC_INDEX_REPORTED (54→71; 2023 latest; flat since 2019). URL resolves (200)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Preschool enrollment has nearly quadrupled since 1970",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SE.PRE.ENRR (2020 latest world value). As with tertiary, it is the gross enrollment ratio."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "The world spends a growing share of income on research",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI GB.XPD.RSDV.GD.ZS (2023 = 2.60; 2000 = 2.045, so '2.0%' is acceptable rounding)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Researchers per person up by half since 2000",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SP.POP.SCIE.RD.P6 (2020 latest; +53%)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "More births are attended by trained health workers",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.STA.BRTC.ZS (only 2000, 2010 and 2019 world values exist; 2019 = 83.3). The data are seven years old; UNICEF's newer global estimate (~86%) is a different series."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Open defecation fell by four-fifths since 2000",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.STA.ODFC.ZS (2024 = 4.35; −80%)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Far more people have high blood pressure under control",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WHO GHO NCD_HYP_CONTROL_A (GLOBAL, both sexes; all match; 2019 is the latest in that series).",
+   "sourceUrl is a raw OData JSON endpoint, not a human-readable page. The GHO indicator-details page slug could not be confirmed (guessed slug returned 404).",
+   "Newer figure exists: WHO's Global hypertension report 2025 and fact sheet give ~23% (320M) controlled in 2024. That's a different estimation round, and probably crude rather than age-standardized, so it can't be appended to this chart. Update the series when GHO publishes the new round, or footnote it. No corrected row: replacement URL and values not verified."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Hepatitis B infection in young children keeps falling",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WHO GHO SDGHEPHBSAGPRV (GLOBAL, under-5: 0.8, 0.8, 0.7×4, 0.6×4). URL resolves to the under-5 indicator page.",
+   "'Keeps falling' overstates: the estimate has been flat at 0.6% for 2021–2024, and the 95% intervals overlap (2015 0.6–1.1; 2024 0.5–0.8)."
+  ],
+  "corrected_row": [
+   "Health",
+   "0.6%",
+   "",
+   "Fewer young children carry hepatitis B than a decade ago",
+   "0.6% of children under 5 carried hepatitis B in 2024, down from 0.8% in 2015. It has held at 0.6% since 2021.",
+   "WHO",
+   "2024",
+   "t:2015:0.8,2017:0.7,2019:0.7,2021:0.6,2024:0.6",
+   "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/hepatitis-b-surface-antigen-(hbsag)-prevalence-among-children-under-5-years",
+   "HBsAg prevalence among children under 5, %"
+  ]
+ },
+ {
+  "title": "Anemia in women has risen since 2011",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WDI SH.ANM.ALLW.ZS (2011 = 27.59 low; 2023 = 30.72)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Forest lost to wildfires hit a record",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs OWID 'tree-cover-loss-from-wildfires' (all match, through 2024).",
+   "Stale and no longer a 'record' as of the latest year: GFW/UMD released 2025 data on Apr 29 2026. Fires caused 42% of 25.5 Mha of loss (~10.7 Mha), and WRI says 2025 ranked third behind 2024 (record) and 2023. Title 'hit a record' should become e.g. 'Forest lost to fires has risen sharply since 2001', and the chart should add 2025 from the 2026 GFW release (same vintage for all years). No corrected row: the exact 2025 fire-loss value in a consistent vintage was not verified."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Plastic production has grown 230-fold since 1950",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs OWID global-plastics-production (2019 = 459.7Mt; 230x). 2019 is the end of that consistent series."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Oceans are growing more acidic",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs OWID seawater-ph (HOT/ALOHA): 8.1068 → 8.0424.",
+   "The actual drop is 0.064, not '0.07' (that came from subtracting rounded values). 10^0.064 ≈ 1.16, so the 16% is right."
+  ],
+  "corrected_row": [
+   "Climate",
+   "8.04 pH",
+   "",
+   "Oceans are growing more acidic",
+   "Surface seawater at Hawaii's long-term station averaged pH 8.04 in 2024, down from 8.11 in 1992. That drop of about 0.06 means about 16% more acidic.",
+   "NOAA / Univ. of Hawaii via OWID",
+   "2024",
+   "t:1992:8.107,1996:8.098,2000:8.085,2004:8.090,2008:8.080,2012:8.072,2016:8.068,2020:8.052,2024:8.042",
+   "https://ourworldindata.org/grapher/seawater-ph",
+   "Ocean surface pH, Hawaii Ocean Time-series (lower = more acidic)"
+  ]
+ },
+ {
+  "title": "The COVID pandemic caused about 26 million excess deaths",
+  "verdict": "cut",
+  "problems": [
+   "Values match OWID/The Economist (25.65M central estimate at 2023-12-25), but the stat doesn't fit the site.",
+   "(1) The chart is cumulative, so it can only rise. It shows no direction of change in the world, just a past event.",
+   "(2) Model estimate with a very wide 95% interval (18.9–33.8M), discontinued after 2023; WHO's own 2020–21 estimate (14.9M) differs.",
+   "(3) 'Caused by the pandemic' attributes all excess deaths, including indirect and policy-related ones, to COVID. That attribution is politically contested in the US.",
+   "Also a minor error: 25.65/7.01 = 3.66, so 'about 3.7 times', not 3.6."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "World food prices are far above 2000, after inflation",
+  "verdict": "fix",
+  "problems": [
+   "All values verified in FAO food_price_index_nominal_real.xlsx (Real column).",
+   "Spin: the headline baseline (2000, 67.5) is the lowest value since 1987. Measuring from the chart's own start (1990) gives +43%. Retitled; also clarified that the FAO index tracks international commodity prices, not retail food prices."
+  ],
+  "corrected_row": [
+   "Food",
+   "+43%",
+   "",
+   "World food commodity prices are 43% above 1990, after inflation",
+   "The FAO Food Price Index in real terms averaged 109.6 in 2025, 43% above 1990 (76.6) and 62% above 2000 (67.5). It remains below its 1974 peak of 138.",
+   "FAO",
+   "2025",
+   "t:1990:76.6,1995:83.6,2000:67.5,2005:77.2,2008:114.5,2011:118.7,2015:95.1,2019:95.5,2022:123.1,2025:109.6",
+   "https://www.fao.org/worldfoodsituation/foodpricesindex/en/",
+   "FAO Food Price Index, real (2014–16 = 100), annual average"
+  ]
+ },
+ {
+  "title": "7 in 10 children in poorer countries can't read by age 10",
+  "verdict": "cut",
+  "problems": [
+   "Not supportable as a trend. The World Bank release at the sourceUrl says the 2015 figure of 53% was an earlier estimate and that 'updated and revised data' put the pre-pandemic rate at 57%. So the charted 2015→2019 'rise' is a data revision, not a change.",
+   "The 2022 value (70%) is a simulation of pandemic impact, not a measurement, and it is now four years old. No measured trend remains."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Drug-resistant infections kill over a million a year",
+  "verdict": "fix",
+  "problems": [
+   "1990 = 1.06M confirmed (EurekAlert release for the Lancet GBD 2021 AMR paper: 'In 1990, there were 1.06 million deaths directly due to AMR'). 2019 = 1.27M and 2021 = 1.14M confirmed. So the researcher's derived value is correct.",
+   "Balance: the description cited only the 70+ rise (>80%) and left out the paper's other headline age finding, that under-5 AMR deaths fell by more than 50%. Added it.",
+   "ox.ac.uk blocks scripted requests (403); the page was confirmed via search. Mood is OK (+8% over 1990–2021), but per-capita AMR mortality fell, so keep the title factual as it is."
+  ],
+  "corrected_row": [
+   "Health",
+   "1.14M",
+   "",
+   "Drug-resistant infections kill over a million a year",
+   "Bacterial antimicrobial resistance directly caused 1.14 million deaths in 2021, up from 1.06 million in 1990. Deaths among children under 5 fell by more than half, while deaths among people 70 and older rose over 80%.",
+   "The Lancet (GRAM)",
+   "2021",
+   "t:1990:1.06,2019:1.27,2021:1.14",
+   "https://www.ox.ac.uk/news/2024-09-17-antibiotic-resistance-has-claimed-least-one-million-lives-each-year-1990",
+   "Deaths directly attributable to bacterial AMR, millions per year"
+  ]
+ },
+ {
+  "title": "Child obesity worldwide is seven times its 1980 level",
+  "verdict": "fix",
+  "problems": [
+   "Values verified vs WHO GHO NCD_BMI_PLUS2C (GLOBAL, both sexes, 5–19: 1.10→8.22).",
+   "sourceUrl was a raw OData JSON endpoint. Replaced with the GHO indicator page (verified 200, crude-estimate definition)."
+  ],
+  "corrected_row": [
+   "Health",
+   "8.2%",
+   "",
+   "Child obesity worldwide is seven times its 1980 level",
+   "8.2% of children and teens aged 5–19 had obesity in 2024, up from 1.1% in 1980 and 3.2% in 2000.",
+   "WHO / NCD-RisC",
+   "2024",
+   "t:1980:1.1,1990:1.9,2000:3.2,2005:4.0,2010:4.9,2015:5.9,2020:7.2,2024:8.2",
+   "https://www.who.int/data/gho/data/indicators/indicator-details/GHO/prevalence-of-obesity-among-children-and-adolescents-bmi-2-standard-deviations-above-the-median-(crude-estimate)-(-)",
+   "Children aged 5–19 with obesity, %, world"
+  ]
+ },
+ {
+  "title": "Nearly a third of adults don't get enough exercise",
+  "verdict": "ok",
+  "problems": [
+   "Verified vs WHO GHO NCD_PAA (2022 = 31.27); URL resolves to the matching indicator page."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Teens' math scores in rich countries hit a record low",
+  "verdict": "ok",
+  "problems": [
+   "Verified via OWID/OECD 2026: OECD average math 463.0 (2025) vs 499.5 (2003); reading 460.9. OECD itself calls these the lowest ever. Note: near-duplicate of the US PISA stat (both 463), and the set of OECD countries averaged varies by round."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Landmine casualties are rising again",
+  "verdict": "ok",
+  "problems": [
+   "Verified: 2025 = 6,929 (HRW release at URL, Landmine Monitor 2026); 2024 = 6,279 (Landmine Monitor 2025 major findings); 2023 = 5,757 (Humanity & Inclusion). 'Rising again' is accurate. Suggest extending the chart with earlier Monitor totals (2013 low, 2016 peak) for context."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Greenhouse gas emissions hit a new record",
+  "verdict": "fix",
+  "problems": [
+   "2024 values verified vs WDI EN.GHG.ALL.MT.CE.AR5, but that's not the latest. EDGAR's 2026 report (JRC, Sept 2026) gives 2025 = 54.1 Gt CO2e excl. LULUCF, a new record (+0.7%).",
+   "Corrected row uses the EDGAR_2026_GHG_booklet_2026.xlsx 'GLOBAL TOTAL' row throughout (single vintage; 2025 is the series max)."
+  ],
+  "corrected_row": [
+   "Climate",
+   "54.1 Gt",
+   "",
+   "Greenhouse gas emissions hit a new record",
+   "The world emitted 54.1 billion tonnes of greenhouse gases (CO₂-equivalent) in 2025, a record and more than double 1970's 23.1 billion.",
+   "EDGAR (EU JRC)",
+   "2025",
+   "t:1970:23.1,1980:28.4,1990:32.1,2000:35.6,2005:40.7,2010:45.4,2015:48.6,2020:49.3,2025:54.1",
+   "https://edgar.jrc.ec.europa.eu/report_2026",
+   "Total greenhouse gas emissions excl. land use, billion tonnes CO₂e"
+  ]
+ },
+ {
+  "title": "Renewable fresh water per person has fallen by 60%",
+  "verdict": "cut",
+  "problems": [
+   "Values verified vs WDI ER.H2O.INTR.PC, but the stat is mechanically just a fixed resource divided by world population. Its 'decline' is population growth relabeled. Whether population growth is 'bad' is contested across the spectrum.",
+   "The global figure (5,393 m³) is far above water-stress thresholds (~1,700), so it says nothing about actual scarcity, which is regional."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Malaria infection rate has crept up since 2015",
+  "verdict": "fix",
+  "problems": [
+   "Stale: World Malaria Report 2026 was published Dec 9 2026 with 2025 data. WHO GHO (MALARIA_EST_INCIDENCE / MALARIA_EST_CASES, GLOBAL) now gives 64.2 per 1,000 and 286.6M cases for 2025, and revises 2024 to 63.2 (from 64 in WMR 2025).",
+   "Corrected row uses the current GHO vintage for all points, which also fills the 3-point gap. Started at 2015 per the original; noted that the rate is still below 2000 (79.4) to avoid overstating. 'Infection rate' changed to 'case rate' (the series counts estimated cases)."
+  ],
+  "corrected_row": [
+   "Health",
+   "64 per 1k",
+   "",
+   "Malaria case rate has crept up since 2015",
+   "There were 64 malaria cases per 1,000 people at risk in 2025 (287 million cases), up from 59 in 2015. The rate is still below 2000's 79.",
+   "WHO World Malaria Report 2026",
+   "2025",
+   "t:2015:59.0,2017:59.4,2019:57.1,2020:59.2,2021:59.3,2022:59.5,2023:62.2,2024:63.2,2025:64.2",
+   "https://www.who.int/teams/global-malaria-programme/reports/world-malaria-report-2026",
+   "Estimated malaria cases per 1,000 people at risk, world"
+  ]
+ }
+]

@@ -1,0 +1,413 @@
+[
+ {
+  "title": "Stroke death rate is down nearly 80% since 1950",
+  "verdict": "fix",
+  "problems": [
+   "Verified 1950-2018 against data.cdc.gov 6rkc-nb2q (Stroke: 180.7, 177.9, 147.7, 96.4, 65.5, 60.9, 39.1, 37.1) and 2024 = 38.6 against NCHS Data Brief 548 text (its data table misprints 338.6). -78.6% supports 'nearly 80%'.",
+   "Chart gap 2018 -> 2024 hides the pandemic bump: NCHS Data Brief 456 gives 38.8 (2020) and 41.1 (2021); Data Brief 548 gives 39.0 (2023). Added those points, and the description now names the 2021 bump.",
+   "Minor: other cards cite www.cdc.gov for db548; use the www form for consistency."
+  ],
+  "corrected_row": [
+   "Health",
+   "38.6",
+   "per 100k",
+   "Stroke death rate is down nearly 80% since 1950",
+   "The age-adjusted stroke death rate fell from 181 per 100,000 in 1950 to 38.6 in 2024. Most of the drop came before 2010. It has been roughly flat since then, apart from a bump to 41.1 in 2021.",
+   "CDC NCHS",
+   "2024",
+   "t:1950:180.7,1960:177.9,1970:147.7,1980:96.4,1990:65.5,2000:60.9,2010:39.1,2018:37.1,2020:38.8,2021:41.1,2023:39,2024:38.6",
+   "https://www.cdc.gov/nchs/products/databriefs/db548.htm",
+   "US stroke deaths per 100k (age-adjusted)"
+  ]
+ },
+ {
+  "title": "Air-pollution death rate fell by three-quarters",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 9 rate points and the counts (186,400 in 1990, 82,500 in 2023) against the State of Global Air 2025 CSV export (GBD 2023). The CSV footer citation says 'SoGA 2023 / GBD 2021', but the app and data are the 2025 release.",
+   "Note: these are modelled estimates with wide uncertainty (2023: 7.1-21). The level of PM2.5 mortality is contested in US policy debates, but the downward direction is not. 'Deaths linked to' is suitably hedged. Related to the existing EPA PM2.5 card but distinct, since this one measures deaths, not concentrations."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer older Americans are living with dementia",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 4 points (11.9, 9.2, 9.6, 8.2) against the UMich release of July 17, 2024. The URL resolves. No newer NHATS series was found.",
+   "Spin risk: the headline 8.2% (2021) is pushed down by COVID deaths. The authors say the slight rise in dementia was 'swamped' by deaths of people with dementia, so 'partly' understates this. Reworded to 'mainly' and said plainly that the 2020-21 drop is not a health gain. The real finding is the pre-pandemic 2011-2019 decline.",
+   "Only 4 points, with a 2012-2018 gap (values are in the journal article, which I did not verify). The release does not say whether the rates are age-adjusted."
+  ],
+  "corrected_row": [
+   "Health",
+   "8.2%",
+   "",
+   "Fewer older Americans are living with dementia",
+   "The share of adults 72 and older with dementia fell from 11.9% in 2011 to 9.2% in 2019, before the pandemic. The further drop to 8.2% in 2021 came mainly because COVID killed many people who had dementia, not because brain health improved.",
+   "University of Michigan (NHATS, NIA-funded)",
+   "2021",
+   "t:2011:11.9,2019:9.2,2020:9.6,2021:8.2",
+   "https://news.umich.edu/covid-accelerated-declines-in-dementia-trends-for-us-older-adults",
+   "US adults 72+ with dementia, %"
+  ]
+ },
+ {
+  "title": "Typical family wealth is up 82% since 1989",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 11 points against SCF 2025 real historical tables (Table 4, All families, median, thousands of 2025 $). +82% (118.4 to 215.9) is correct. 1989 is the first year of the comparable series, not a chosen trough.",
+   "Note: 2022 to 2025 was only +2%, and the median fell for families under 35 (Fed bulletin). That is distributional and fine to omit."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "More families are saving in retirement accounts",
+  "verdict": "cut",
+  "problems": [
+   "Numbers verified (SCF Table 6, All families, Retirement accounts: 37.1 in 1989 ... 52.8 in 2001 ... 50.5 in 2019, 54.9 in 2025; median holdings 27.8 to 106.0 thousand 2025 $).",
+   "Misleading as a 'good' card. Nearly all of the rise happened 1989-2001. Ownership has been 49-55% for 24 years (52.8% in 2001 vs 54.9% in 2025), so the present-tense title implies progress that isn't there.",
+   "The measure counts 401(k)/IRA-type accounts and excludes defined-benefit pensions. Much of the long-run rise reflects employers swapping pensions for 401(k)s, which many on the left and among retirement researchers do not see as an improvement. The direction is therefore not broadly agreed to be 'better'.",
+   "Largely redundant with the 'Typical family wealth' card from the same survey. No honest rewording leaves a meaningful 'good' story."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer households are without a bank account",
+  "verdict": "fix",
+  "problems": [
+   "Verified 2025 = 4.1% and 'lowest since 2009' against the FDIC GovDelivery bulletin of Dec 3, 2026 ('How America Banks' survey). 2011 = 8.2%, 2021 = 4.5% and 2023 = 4.2% are confirmed by FDIC pages; the 2009-2019 values match FDIC Figure ES.1 as cited.",
+   "Flat recent trend: 4.5 (2021), 4.2 (2023), 4.1 (2025). FDIC says 2021 to 2023 was not significant. Added 'little changed since 2021' so the card doesn't imply recent progress."
+  ],
+  "corrected_row": [
+   "Money",
+   "4.1%",
+   "",
+   "Fewer households are without a bank account",
+   "4.1% of US households had no bank or credit union account in 2025, the lowest since the FDIC survey began in 2009, though little changed since 2021 (4.5%). The rate peaked at 8.2% in 2011.",
+   "FDIC",
+   "2025",
+   "t:2009:7.6,2011:8.2,2013:7.7,2015:7,2017:6.5,2019:5.4,2021:4.5,2023:4.2,2025:4.1",
+   "https://content.govdelivery.com/accounts/USFDIC/bulletins/434f4e0",
+   "US households with no bank account, %"
+  ]
+ },
+ {
+  "title": "Smoking during pregnancy fell by two-thirds since 2016",
+  "verdict": "ok",
+  "problems": [
+   "Verified 2016 7.2%, 2023 3.0% and 2024 2.4% (down 67%) against NVSR 75-2, 'Births: Final Data for 2024' (June 9, 2026). 2021 4.6% is confirmed by NCHS Data Brief 458. 2022 3.7% (MMWR QuickStats) was not re-opened but is consistent.",
+   "2016 is when national revised-certificate data begin, a natural start. 2024 is the latest final birth data. Cigarettes only, not vaping."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Fewer adults have high cholesterol than in 2000",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 11 points against NCHS Data Brief 515 Figure 3 table (age-adjusted). The brief says the decline ran to 2013-2014 with no significant change after, which the description states. The title is comparative ('than in 2000'), not a claim of ongoing progress."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Death rate for young children fell over 80% since 1950",
+  "verdict": "fix",
+  "problems": [
+   "Verified 1950-2018 against data.cdc.gov v6ab-adf5 (1-4 Years). 2023 27.3 and 2024 25.6 match Data Brief 548 text (its table misprints 225.6). -81.6% supports 'over 80%'.",
+   "Chart gap hides the recent rise: final rates were 25.0 in 2021 and 28.0 in 2022 (NCHS Data Brief 492). The rise from 24.0 to 28.0 (+17%) is not 'slight', and the peak was 2022, not 2023. Added both points and reworded."
+  ],
+  "corrected_row": [
+   "Health",
+   "25.6",
+   "per 100k",
+   "Death rate for young children fell over 80% since 1950",
+   "Children aged 1–4 died at a rate of 25.6 per 100,000 in 2024, down from 139 in 1950. The rate rose from 24.0 in 2018 to 28.0 in 2022, then began falling again.",
+   "CDC NCHS",
+   "2024",
+   "t:1950:139.4,1960:109.1,1970:84.5,1980:63.9,1990:46.8,2000:32.4,2010:26.5,2018:24,2021:25,2022:28,2023:27.3,2024:25.6",
+   "https://www.cdc.gov/nchs/products/databriefs/db548.htm",
+   "US deaths per 100k children aged 1–4"
+  ]
+ },
+ {
+  "title": "Crime against students at school fell nearly 90%",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 9 points against NCES Digest 2024 Table 228.20 ('At school', Total rate). 1992 is the first year, not a peak (1993 was 193.5). Excluding 2020 and 2021 (11.2, 6.8) is correct. No 2025 Digest table exists (dt25 returns 404).",
+   "Note: NCES also footnotes 2022 (21.7) for reduced in-school time due to COVID. 2023 (20.0) is not footnoted, so the endpoint stands. The 2023 SE is wide."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Far fewer children breathe secondhand smoke",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 11 points against childstats.gov PHY2.A (Total, any detectable cotinine >= 0.05 ng/mL). The table notes 2017–Mar 2020 is 'not strictly comparable' with earlier years.",
+   "Wording: cotinine is a marker of exposure, not 'nicotine from tobacco smoke'. 37.3 (2012), 35.5, 35.6 and 34.6 is a stall, not 'slowed'."
+  ],
+  "corrected_row": [
+   "Youth",
+   "34.6%",
+   "",
+   "Far fewer children breathe secondhand smoke",
+   "About 35% of children aged 4–17 had cotinine, a sign of recent tobacco-smoke exposure, in their blood in 2017–2020, down from 84% in 1988–1994. The share has barely changed since about 2012.",
+   "Federal Interagency Forum on Child and Family Statistics (CDC NHANES)",
+   "2020",
+   "t:1994:84.4,2000:64.2,2002:52.6,2004:61.1,2006:48.9,2008:50,2010:39.6,2012:37.3,2014:35.5,2016:35.6,2020:34.6",
+   "https://www.childstats.gov/americaschildren/tables/phy2a.asp?popup=true",
+   "US children 4–17 with detectable cotinine (smoke exposure), %"
+  ]
+ },
+ {
+  "title": "Far fewer older adults have lost all their teeth",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 10 points against data.cdc.gov 36ue-xht5 (Complete tooth loss, Total, 60+, crude). 2017-2018 is the latest cycle in this series.",
+   "Note: the data are 8 years old and flat 2016 to 2018 (11.5 to 11.6). The comparison from 1999-2000 is still accurate."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "More adults could cover a $400 emergency in cash",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 13 points against the Fed SHED 2025 report (published 2026), accessible-version Figure 24.",
+   "Wording error: SHED measures how people WOULD pay. The Fed stresses that this differs from whether they COULD (70% could pay $500 from savings). The title and description say 'could'.",
+   "Flat and below its peak: 63% in each of 2022-2025, down from 68% in 2021. The present-tense 'More adults...' implies ongoing improvement, so the title is now comparative."
+  ],
+  "corrected_row": [
+   "Money",
+   "63%",
+   "",
+   "More adults would pay a $400 emergency in cash than in 2013",
+   "63% of adults said they would pay an unexpected $400 expense with cash or its equivalent in 2025, up from 50% in 2013. It peaked at 68% in 2021 and has been 63% each year since 2022.",
+   "Federal Reserve (Survey of Household Economics and Decisionmaking)",
+   "2025",
+   "t:2013:50,2014:53,2015:54,2016:56,2017:59,2018:61,2019:63,2020:64,2021:68,2022:63,2023:63,2024:63,2025:63",
+   "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm",
+   "US adults who would cover a $400 emergency with cash or equivalent, %"
+  ]
+ },
+ {
+  "title": "More college students finish their degree",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 9 points against NCES Digest 2024 Table 326.10 (6-year, All 4-year institutions, Total). The 2017 cohort is partly provisional data. No 2025 table is online (dt25_326.10 returns 404).",
+   "Flat: 64.6, 64.6, 64.5 for the 2015-2017 classes. The description says so, but the title implies ongoing improvement, so it is now comparative. The rate counts first-institution completion only, which the label conveys."
+  ],
+  "corrected_row": [
+   "Education",
+   "64.5%",
+   "",
+   "More college students finish their degree than in the 1990s",
+   "64.5% of full-time students who started at a 4-year college in 2017 earned a bachelor's degree there within six years, up from 55.4% of those who started in 1996. The rate has been flat since the 2015 entering class.",
+   "NCES (Digest of Education Statistics)",
+   "2023",
+   "t:1996:55.4,2000:57.6,2003:57.8,2006:59.2,2009:59.4,2012:62.4,2015:64.6,2016:64.6,2017:64.5",
+   "https://nces.ed.gov/programs/digest/d24/tables/dt24_326.10.asp",
+   "US 6-year bachelor's graduation rate, % (by entering class)"
+  ]
+ },
+ {
+  "title": "Cancer-causing HPV infections in teen girls fell 90%",
+  "verdict": "fix",
+  "problems": [
+   "Verified the 4 points against MMWR 70(12) Table 1 (4vHPV, females 14-19: 11.5, 5.0, 3.3, 1.1). The 2015-2018 estimate is flagged 'unstable' (RSE 30-50%).",
+   "CDC's stated decline is 88%; the raw 90% rests on the unstable endpoint. Use the agency figure.",
+   "'Cancer-causing' is inaccurate: the 4vHPV types include HPV 6 and 11, which cause warts, not cancer. Only 16 and 18 drive most cervical cancers.",
+   "2015-2018 is the latest national estimate (8 years old). Corrected the title, bigNumber, description and label."
+  ],
+  "corrected_row": [
+   "Health",
+   "−88%",
+   "",
+   "HPV infections the vaccine targets fell 88% in teen girls",
+   "Infection with the four HPV types targeted by the first vaccine, including the two behind most cervical cancers, fell from 11.5% of girls aged 14–19 in 2003–2006 to 1.1% in 2015–2018, after the vaccine arrived in 2006. CDC puts the decline at 88%. The latest estimate is imprecise and is the most recent national data.",
+   "CDC (NHANES, MMWR)",
+   "2018",
+   "t:2006:11.5,2010:5,2014:3.3,2018:1.1",
+   "https://www.cdc.gov/mmwr/volumes/70/wr/mm7012a2.htm",
+   "US girls 14–19 with a vaccine-type (4vHPV) infection, %"
+  ]
+ },
+ {
+  "title": "Fewer hospital patients catch infections there",
+  "verdict": "fix",
+  "problems": [
+   "Verified 2023 (2.6%, 518,000 HAIs, 27% less likely than 2015) on CDC 'HAIs: Reports and Data'. 2011 4.0% / 721,800 (NEJM 2014) and 2015 3.2% (NEJM 2018) are as cited in the notes (PMC). Only 3 points, but they are the only 3 national surveys, with consistent definitions.",
+   "sourceUrl https://www.cdc.gov/hai/data/ is a legacy path. The page's canonical URL is https://www.cdc.gov/healthcare-associated-infections/php/data/index.html.",
+   "These are one-day point-prevalence surveys. Added 'on a given day' so the 2.6% isn't read as a yearly risk."
+  ],
+  "corrected_row": [
+   "Health",
+   "2.6%",
+   "",
+   "Fewer hospital patients catch infections there",
+   "On a given day in 2023, 2.6% of US hospital patients had an infection picked up during their care, down from 4.0% in 2011. That is about 518,000 such infections a year, down from roughly 720,000.",
+   "CDC (Emerging Infections Program prevalence surveys)",
+   "2023",
+   "t:2011:4,2015:3.2,2023:2.6",
+   "https://www.cdc.gov/healthcare-associated-infections/php/data/index.html",
+   "US hospital patients with a hospital-acquired infection, %"
+  ]
+ },
+ {
+  "title": "Half of kids now out-earn their parents, down from 90%",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 10 points against Opportunity Insights table1_national_absmob_by_cohort_parpctile.xlsx, column cohort_mean (0.915 ... 0.503). The paper page says '~90% for 1940 to 50% for the 1980s'.",
+   "The title 'now' is misleading. The series ends with people born in 1984 (measured at 30 in 2014); nobody born after 1984 is measured. The title and description now say so.",
+   "Neutrality: the decline is broadly accepted. The level is disputed (e.g., adjustments for household size or other deflators give higher recent shares). The paper says alternative price indices do not change the finding, and that is noted without taking sides."
+  ],
+  "corrected_row": [
+   "Money",
+   "50%",
+   "",
+   "Half of Americans born in the 1980s out-earned their parents, down from 90%",
+   "About 92% of Americans born in 1940 earned more at age 30 than their parents had at that age, after inflation. For those born in 1984, the most recent group measured (at age 30, in 2014), it was about 50%.",
+   "Opportunity Insights (Chetty et al., Science 2017)",
+   "2014",
+   "t:1940:91.5,1945:86.4,1950:78.5,1955:69.6,1960:62.3,1965:59.3,1970:61,1975:58.6,1980:50,1984:50.3",
+   "https://opportunityinsights.org/paper/the-fading-american-dream/",
+   "US children earning more than their parents at 30, % (by birth year)"
+  ]
+ },
+ {
+  "title": "Diabetes in pregnancy is up 40% since 2016",
+  "verdict": "fix",
+  "problems": [
+   "Verified 2016 6.0 and 2021 8.3 (MMWR QuickStats), 2024 8.5 (NVSR 75-2 Table C), and 2020 7.8 against childstats.gov Special8 (78.1 per 1,000). +42% supports 'up 40%'.",
+   "Chart gaps: childstats.gov Special8 gives 63.5 (2017), 66.6 (2018), 69.1 (2019) and 81.0 (2022) per 1,000. The 2022 dip to 8.1 shows the rate has been roughly flat since 2021, so I added those points and said so.",
+   "Not verified: the 2023 value."
+  ],
+  "corrected_row": [
+   "Family",
+   "8.5%",
+   "",
+   "Diabetes in pregnancy is up 40% since 2016",
+   "8.5% of mothers who gave birth in 2024 had diabetes diagnosed during pregnancy, up from 6.0% in 2016, when national data begin. Most of the rise came by 2021. It raises risks for mother and baby, including preterm birth, cesarean delivery and later type 2 diabetes.",
+   "CDC NCHS (birth certificates)",
+   "2024",
+   "t:2016:6,2017:6.4,2018:6.7,2019:6.9,2020:7.8,2021:8.3,2022:8.1,2024:8.5",
+   "https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf",
+   "US mothers with gestational diabetes, %"
+  ]
+ },
+ {
+  "title": "More adults report trouble remembering or concentrating",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 7 points and the 18-34 values (12.7 to 25.5) against data.cdc.gov gj3i-hsbz. The rise is in every age group.",
+   "I found no 2024-2025 NHIS questionnaire or mode change. The redesign is planned for 2028, and the footnote IDs are unchanged across 2019-2025. 2020-21 had pandemic phone interviewing. The rise is corroborated independently by BRFSS (de Havenon et al., Neurology 2025: 5.3% to 7.4%, 2013-2023, nearly doubling for ages 18-39).",
+   "The description correctly says 'at least some difficulty' (low threshold, self-reported)."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "Air-pollution death rate has halved since 1990",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 9 rate points and the counts (7,107,000 in 1990, 7,915,000 in 2023) against the SoGA 2025 global CSV export. Household solid-fuel deaths fell from 107 to 33.3 per 100k, which supports 'mostly because fewer homes burn solid fuel'.",
+   "'Halved' overstates slightly (-49%), so the title now says 'nearly halved'.",
+   "'Yearly deaths stayed near 8 million' is wrong: deaths rose from 7.1M to 7.9M.",
+   "The rate has been flat since 2020 (90.9, 92.3, 93.7, 92), and the description should say so."
+  ],
+  "corrected_row": [
+   "Health",
+   "92",
+   "per 100k",
+   "Air-pollution death rate has nearly halved since 1990",
+   "The estimated age-adjusted death rate from air pollution fell from 180 per 100,000 in 1990 to 92 in 2023, mostly because fewer homes burn solid fuel. It has been flat since 2020. Because the population grew and aged, yearly deaths rose from 7.1 million to 7.9 million.",
+   "Health Effects Institute (State of Global Air) / IHME GBD",
+   "2023",
+   "t:1990:180,1995:171,2000:160,2005:143,2010:125,2015:112,2019:97.2,2021:92.3,2023:92",
+   "https://www.stateofglobalair.org/data",
+   "World deaths from air pollution per 100k (age-standardized)"
+  ]
+ },
+ {
+  "title": "More homes have soap and water for handwashing",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 8 points against the World Bank API SH.STA.HYGN.ZS (WLD, updated 2026-11-11). Note that JMP's own global estimate is about 2 points higher (80% in 2024), but the values are not mixed."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "HPV vaccination of girls has nearly tripled in a decade",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 8 points against WHO GHO SDGHPVRECEIVED (GLOBAL, updated 2026-07-14). 12 to 33 is 2.75x ('nearly tripled'). 2015 is not a trough (the full series rises from 4 in 2010).",
+   "The WHO fact sheet (Jul 15, 2026) calls the 33% 'first-dose' coverage. The card says 'vaccinated', which implies a full course. Clarified in the description and label. Much of the recent jump reflects single-dose schedules (93 countries by end-2025)."
+  ],
+  "corrected_row": [
+   "Health",
+   "33%",
+   "",
+   "HPV vaccination of girls has nearly tripled in a decade",
+   "33% of girls worldwide had received at least a first dose of HPV vaccine by their target age in 2025, up from 12% in 2015. The vaccine prevents most cervical cancer, which kills about 350,000 women a year.",
+   "WHO / UNICEF (WUENIC)",
+   "2025",
+   "t:2015:12,2017:15,2019:17,2021:16,2022:20,2023:26,2024:31,2025:33",
+   "https://www.who.int/en/news-room/fact-sheets/detail/immunization-coverage",
+   "Girls with a first dose of HPV vaccine by target age, % (world)"
+  ]
+ },
+ {
+  "title": "Four in five older people now receive a pension",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 8 points against ILOSTAT SDG_0131_SEX_SOC_RT_A (X01, SEX_T, SOC_CONTIG_PENSION; 2009 70.5 ... 2023 79.6). The 79.6%, 12.7% low-income and 96.8% high-income figures are confirmed on the sourceUrl.",
+   "The sourceUrl is an ILOSTAT blog mainly about older workers' underemployment. It contains the figures, but it is not the most specific page. Flat 2021-2023 (79.4 to 79.6). Modelled series; don't mix vintages."
+  ],
+  "corrected_row": null
+ },
+ {
+  "title": "World unemployment is the lowest since 1991",
+  "verdict": "fix",
+  "problems": [
+   "The card's values match the World Bank WDI API (SL.UEM.TOTL.ZS, 2025 = 4.79, the series minimum). The ILO's own current modelled series disagrees: ILOSTAT UNE_2EAP_SEX_AGE_RT_A, World, 15+, gives 2023 4.904, 2024 4.901, 2025 4.952. In the primary source, 2025 is NOT the record low; it is flat with 2023-2024. ILO's Jan 2026 release says the rate is stable at 4.9%.",
+   "'Lowest since 1991' is ambiguous (1991 was higher, 5.1%) and claims too much. The corrected row uses the ILO series: 'near its lowest on record'.",
+   "Caller may want to confirm which ILO vintage is newest. Both vintages show a 2023-2025 plateau at a record-low level."
+  ],
+  "corrected_row": [
+   "Money",
+   "4.95%",
+   "",
+   "World unemployment is near its lowest on record",
+   "About 4.95% of the world's labour force was unemployed in 2025, close to the record lows of 4.9% in 2023 and 2024 and below every year from 1991 to 2022. It peaked at 6.6% in the 2020 pandemic year. Unemployment understates job shortages in poorer countries, where informal work is common.",
+   "ILO (modelled estimates, ILOSTAT)",
+   "2025",
+   "t:1991:5.09,1995:5.9,2000:6.1,2003:6.47,2007:5.76,2009:6.4,2015:6,2019:5.6,2020:6.58,2022:5.26,2023:4.9,2024:4.9,2025:4.95",
+   "https://www.ilo.org/resource/news/global-job-quality-stagnates-despite-resilient-growth",
+   "World unemployment rate, % of labour force 15+ (ILO modelled)"
+  ]
+ },
+ {
+  "title": "Fewer babies are born underweight",
+  "verdict": "fix",
+  "problems": [
+   "Verified all 9 points against the World Bank API SH.STA.BRTW.ZS (WLD). The 2023 UNICEF-WHO edition (data to 2020) is still the latest; WHO confirms 14.7% / 19.8M in 2020.",
+   "Not just 'slowed': 14.76 (2014), 14.51 (2017) and 14.72 (2020) show no progress for six years. The present-tense title implies improvement, so it is now comparative."
+  ],
+  "corrected_row": [
+   "Family",
+   "14.7%",
+   "",
+   "Fewer babies are born underweight than in 2000",
+   "14.7% of babies worldwide were born weighing under 2.5 kg in 2020, down from 16.6% in 2000. There has been almost no progress since about 2014, and about 20 million babies a year are still born too small.",
+   "UNICEF / WHO (joint low birthweight estimates)",
+   "2020",
+   "t:2000:16.57,2003:16.43,2006:15.89,2009:15.42,2012:15,2014:14.76,2016:14.62,2018:14.65,2020:14.72",
+   "https://data.worldbank.org/indicator/SH.STA.BRTW.ZS?locations=1W",
+   "World babies born with low birthweight, %"
+  ]
+ },
+ {
+  "title": "Fewer young children are anaemic than in 2000",
+  "verdict": "ok",
+  "problems": [
+   "Verified all 8 points against WHO GHO NUTRITION_ANAEMIA_CHILDREN_PREV (GLOBAL), and 269 million in 2019 (NUTRITION_ANAEMIA_CHILDREN_NUM). 2019 is still the last year for children; WHO updated only the women's series to 2023. The sourceUrl page states 39.8% in 2019.",
+   "The title is comparative and the description says progress stalled after 2015, which is fine. It is consistent with the existing women's-anaemia 'bad' card."
+  ],
+  "corrected_row": null
+ }
+]

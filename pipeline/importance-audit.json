@@ -1,0 +1,2069 @@
+[
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Life expectancy hit an all-time high",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Headline measure of population health; CDC, long series.",
+  "row": 1
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Women's life expectancy reached 81.4",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Near-duplicate of overall life expectancy; same source and trend. Put the women's/men's figures in the description of the main card.",
+  "keep_instead": "Life expectancy hit an all-time high",
+  "row": 2
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Every leading cause of death declined",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "The chart is the age-adjusted all-cause death rate, which tells the same story as life expectancy. '10 of 10 causes declined' is a single-year talking point (2024 vs 2023), not a long-run trend.",
+  "keep_instead": "Life expectancy hit an all-time high",
+  "flags": [
+   "spin"
+  ],
+  "data_issue": "Big number '10 of 10' doesn't match the chart (all-cause death rate).",
+  "row": 3
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Murder rate tied the lowest on record",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Murder is the most reliably measured violent crime and the core safety indicator. FBI is the right source.",
+  "row": 4
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Violent crime had its biggest one-year drop",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Violent crime rate is a core safety indicator. Lead with the rate (about 330 per 100k), not with 'biggest one-year drop', which makes one year's change the headline.",
+  "flags": [
+   "spin"
+  ],
+  "row": 5
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Robbery rate hit a record low",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Robbery is a sub-category of violent crime, which is already shown.",
+  "keep_instead": "Violent crime had its biggest one-year drop",
+  "data_issue": "Description says FBI data 'going back to 1985' but the chart starts in 1990.",
+  "row": 6
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Carjackings in big cities since 2019",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Uses a nine-city sample from a think tank over six years, and carjacking is a small slice of crime. The chart rises then falls, so '−29% since 2019' depends on the start year.",
+  "keep_instead": "Murder rate tied the lowest on record",
+  "flags": [
+   "spin"
+  ],
+  "row": 7
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Gun homicides fell sharply",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Gun homicides make up about three-quarters of murders, so this repeats the murder-rate card. Put the gun-homicide count in that card's description.",
+  "keep_instead": "Murder rate tied the lowest on record",
+  "row": 8
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Overdose deaths fell for a third straight year",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Overdoses kill about 70k a year, a leading cause of death for working-age adults. CDC data.",
+  "row": 9
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Fentanyl deaths roughly halved",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Fentanyl deaths are the bulk of overdose deaths, so this is a sub-statistic of the overdose card.",
+  "keep_instead": "Overdose deaths fell for a third straight year",
+  "row": 10
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Accidental injury deaths fell the most of any cause",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Overdoses drive this category, so the card repeats the overdose story. Its own chart shows a rise from 36 in 1990 to 53 in 2024, so a 'good' label is misleading.",
+  "keep_instead": "Overdose deaths fell for a third straight year",
+  "flags": [
+   "spin"
+  ],
+  "row": 11
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Driving is about 20 times safer per mile than in 1921",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Traffic deaths are a leading killer of young people. The per-mile rate is the right long-run measure. NHTSA/FHWA.",
+  "row": 12
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Cancer death rate since its 1991 peak",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Cancer is the second-leading cause of death. The age-adjusted death rate is the best summary measure.",
+  "row": 13
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Five-year cancer survival reached 70%",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Overlaps with the cancer death rate. Five-year survival rises partly because screening finds cancers earlier (lead-time bias), which makes it a weaker measure than the death rate.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "data_issue": "Big number says 70% but the chart ends at 73.6%.",
+  "row": 14
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Lung cancer death rate for men since 1990",
+  "verdict": "merge",
+  "importance": 2,
+  "reason": "Narrow sub-statistic of the cancer death rate. Fold it into the cancer card (and/or the smoking card) as a note.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "data_issue": "Big number and title are for men, but the chart shows both sexes.",
+  "row": 15
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Heart disease death rate drop since the late 1960s",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Heart disease is the leading cause of death. Long series, age-adjusted, CDC.",
+  "row": 16
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Adult smoking at an 80-year low",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Smoking is the leading preventable cause of death. Gallup's long series is credible; CDC NHIS could be cited alongside it.",
+  "better_measure": "Cross-check with CDC NHIS adult cigarette smoking prevalence",
+  "row": 17
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Teen birth rate hit another record low",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Teen births affect education and income for many young women. CDC NCHS, long series, and the direction is broadly agreed.",
+  "row": 18
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Youth vaping fell to a decade low",
+  "verdict": "merge",
+  "importance": 2,
+  "reason": "Short series (2019–2025), and the harms of vaping are less established. Combine with youth smoking into one 'youth nicotine use (any product)' card.",
+  "keep_instead": "Daily smoking by high school seniors near zero",
+  "row": 19
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Infant mortality near a record low",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Infant mortality is a core health indicator. CDC, long series.",
+  "row": 20
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Maternal mortality fell to its lowest since 2018",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Core maternal health indicator. Note: the 2003 pregnancy-checkbox change on death certificates breaks the series, so compare 1915 to 2024 with care.",
+  "row": 21
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Uninsured rate is about half its 2010 level",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Insurance coverage affects access to care for tens of millions. Census ACS.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Same data as 'People with no health insurance'. Show one card. The ACA makes this politically sensitive, but fewer uninsured is broadly seen as good.",
+  "row": 22
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "New HIV infections fell",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "HIV is still a significant US epidemic, but the chart has only two points. Extend it with the CDC incidence series from 2010.",
+  "data_issue": "Only 2 data points, ending in 2022.",
+  "row": 23
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Median household income hit a record",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Real median household income is the best single measure of typical living standards. Census.",
+  "row": 24
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Official poverty rate fell for a third year",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Poverty is core. The Official Poverty Measure is widely criticized on both left and right; consider showing the Supplemental Poverty Measure (Census) alongside it.",
+  "better_measure": "Census Supplemental Poverty Measure (SPM)",
+  "row": 25
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Child poverty hit a record low",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Child poverty affects lifelong outcomes and gets its own national attention. Note that the SPM child rate rose sharply after 2021, so the 'record low' on the official measure needs that caveat.",
+  "better_measure": "Also show SPM child poverty",
+  "flags": [
+   "contested"
+  ],
+  "row": 26
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Hispanic poverty hit a record low",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Single ethnic sub-group of the poverty rate. Showing only the subgroup at a record low looks cherry-picked.",
+  "keep_instead": "Official poverty rate fell for a third year",
+  "flags": [
+   "spin"
+  ],
+  "row": 27
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Black household income rose 4.8%",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Single racial sub-group of household income. Census itself says the gaps between groups' gains weren't significant, so it adds nothing beyond the median-income card.",
+  "keep_instead": "Median household income hit a record",
+  "flags": [
+   "spin"
+  ],
+  "row": 28
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Poverty among seniors",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Age sub-group of the poverty rate. Fold '35% in 1959 to 10%' into the poverty card description.",
+  "keep_instead": "Official poverty rate fell for a third year",
+  "row": 29
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Americans in upper-income households",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Two data points from Pew, with a relative income definition. Pew presents this as the shrinking middle class, so calling it 'good' is contested framing.",
+  "keep_instead": "Median household income hit a record",
+  "flags": [
+   "spin",
+   "contested"
+  ],
+  "row": 30
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Six common air pollutants since 1970",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Air pollution harms health and EPA is authoritative. Emissions are a step removed from exposure; ambient PM2.5 concentration would be the stronger health measure.",
+  "better_measure": "EPA national annual-mean PM2.5 concentration (or ozone + PM2.5 design values)",
+  "data_issue": "Title says 'six common air pollutants' but the chart label lists four (CO, NOx, SO2, VOCs).",
+  "row": 31
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Energy CO₂ emissions below the 2007 peak",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Major long-run environmental indicator. EIA.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Big number '~19% below peak' while the description says emissions rose 2% in 2025. The 'good' framing of US emissions is accepted by most, but climate policy is partisan.",
+  "row": 32
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Drop in children's blood lead since the 1970s",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Lead exposure lowers children's IQ, and this is a major public-health win.",
+  "data_issue": "Data ends in 2016 (stale). NHANES has data through 2018 or later.",
+  "row": 33
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Bald eagles came back",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "A single iconic species. It's a nice story but not a measure of overall wildlife health. The bird-population card covers US biodiversity.",
+  "keep_instead": "Fewer birds in the US and Canada since 1970",
+  "row": 34
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Charitable giving hit a record",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Two data points in nominal-ish dollars. Total giving tracks GDP and the stock market. The share of households who give has been falling, so a 'record' headline is spin.",
+  "better_measure": "Giving as % of GDP or share of households that donate (Indiana Univ. Philanthropy Panel Study)",
+  "flags": [
+   "spin"
+  ],
+  "row": 35
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Homelessness fell for the first time since 2016",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same chart and data as 'Homeless on a single night'. A 3% drop the year after a record high isn't a long-run improvement. Show one homelessness card.",
+  "keep_instead": "Homeless on a single night",
+  "flags": [
+   "spin"
+  ],
+  "row": 36
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Veteran homelessness since 2009",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-group of the homelessness count. Mention the veteran decline in the homelessness card.",
+  "keep_instead": "Homeless on a single night",
+  "row": 37
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "High school graduation rate",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "High school completion is core for education. Note that grad rates rose while NAEP scores fell, so some see it as grade inflation.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Series only 2012–2022 (ACGR).",
+  "row": 38
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Adults with a bachelor's degree",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Educational attainment is important. Whether more degrees are unambiguously 'good' is now debated across the spectrum because of cost and debt.",
+  "better_measure": "Consider 'adults 25+ with at least a high school diploma' plus bachelor's share (Census CPS)",
+  "flags": [
+   "contested"
+  ],
+  "row": 39
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Traffic deaths fell 16 quarters in a row",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Duplicate of the traffic-safety card. '16 quarters in a row' is a streak headline. Put the death count in the per-mile card.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "flags": [
+   "spin"
+  ],
+  "row": 40
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Overdoses back to pre-pandemic levels",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Duplicate of 'Overdose deaths fell for a third straight year' (same series).",
+  "keep_instead": "Overdose deaths fell for a third straight year",
+  "row": 41
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Cystic fibrosis survival age nearly doubled",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Cystic fibrosis affects about 40k Americans, which is niche. The jump to 65 is a projection based on new drugs, not observed survival.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "row": 42
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Workplace injury rate fell nearly 80% since 1972",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Workplace safety affects about 160M workers. BLS. The injury rate depends on employer self-reporting; the fatal injury rate is more reliable.",
+  "better_measure": "BLS Census of Fatal Occupational Injuries, deaths per 100k FTE workers",
+  "row": 43
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Daily smoking by high school seniors near zero",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Youth nicotine use matters, but showing only daily cigarette smoking leaves out vaping, which replaced it, and that flatters the trend.",
+  "better_measure": "Share of high schoolers using any tobacco/nicotine product, including e-cigarettes (CDC/FDA NYTS or Monitoring the Future)",
+  "flags": [
+   "spin"
+  ],
+  "row": 44
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Teen crash deaths fell two-thirds since 1975",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-group of traffic deaths, which are already shown.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "row": 45
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Pedestrian deaths fell for a third straight year",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-category of traffic deaths. Still above 2017, so the 'good' framing is generous. Use the GHSA figure only as a description note; NHTSA FARS is the official source.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "flags": [
+   "spin"
+  ],
+  "row": 46
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Cervical precancers in young women fell 79%",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Narrow sub-statistic (precancers, ages 20–24, screened women).",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "better_measure": "Cervical cancer incidence or HPV vaccination coverage among teens (CDC NIS-Teen)",
+  "row": 47
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Childhood cancer survival reached 85%",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Moving and long-run, but a sub-statistic of cancer. Put it in the cancer card's description.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "data_issue": "Data ends in 2016.",
+  "row": 48
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Burglary rate fell by three-quarters since 2006",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Property crime touches many households, but burglary alone is one slice of it.",
+  "better_measure": "Overall property crime rate (FBI) or NCVS household property victimization rate (BJS)",
+  "row": 49
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Breast cancer death rate fell 44% since 1989",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Most common cancer in women, but a sub-statistic of the overall cancer death rate. Fold it into the cancer card.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "row": 50
+ },
+ {
+  "region": "us",
+  "mood": "good",
+  "title": "Lightning deaths down from 340 a year in 1940",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "About 20 deaths a year. A curiosity.",
+  "better_measure": "US weather-related deaths per year (NWS hazard statistics, all hazards)",
+  "row": 51
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "National debt doubled in a decade",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Federal fiscal health is important, but nominal dollars mislead because every number grows with inflation and GDP.",
+  "better_measure": "Federal debt held by the public as % of GDP (CBO/OMB historical tables), optionally with net interest as % of GDP or revenue",
+  "flags": [
+   "spin",
+   "contested"
+  ],
+  "data_issue": "Debt/deficit headlines tend to become partisan blame. % of GDP is the neutral standard.",
+  "row": 52
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Federal debt per American",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Duplicate of national debt divided by population. The source is Al Jazeera, a news outlet, rather than Treasury.",
+  "keep_instead": "National debt doubled in a decade",
+  "flags": [
+   "spin"
+  ],
+  "data_issue": "Chart shows total debt in $T, not debt per person.",
+  "row": 53
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Yearly interest on the national debt",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Sub-statistic of federal debt, in nominal dollars. Fold interest as % of GDP or revenue into one fiscal card.",
+  "keep_instead": "National debt doubled in a decade",
+  "row": 54
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Federal deficit",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Part of the same fiscal picture. The nominal deficit has no clear long-run trend (2020 was higher). Fold into the single fiscal card.",
+  "keep_instead": "National debt doubled in a decade",
+  "row": 55
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Health care spending",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Health costs matter a lot, but total national spending in nominal dollars isn't what people feel, and whether more spending is 'bad' is debated.",
+  "better_measure": "Health spending as % of GDP (CMS), or what families pay: average family premium for employer coverage (KFF EHBS) or out-of-pocket spending per person (CMS)",
+  "flags": [
+   "contested"
+  ],
+  "row": 56
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Americans still die younger than peers",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Good honest benchmark against peer countries. KFF/OECD.",
+  "row": 57
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Black mothers' maternal death rate",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "An important disparity, but a sub-statistic of maternal mortality. Put the Black/white gap in the maternal-mortality card's description.",
+  "keep_instead": "Maternal mortality fell to its lowest since 2018",
+  "row": 58
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Measles cases hit the most since 1991",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Measles resurgence and the loss of elimination status are a major public-health signal. Case counts are small; kindergarten MMR coverage is the underlying driver.",
+  "better_measure": "Also consider kindergarten MMR vaccination coverage (CDC SchoolVaxView)",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Vaccine policy is politically charged, but more measles cases is universally bad.",
+  "row": 59
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "People killed by guns",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Gun deaths (homicide + suicide + accident) are a major US cause of death. CDC.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Gun policy is partisan. Most gun deaths are suicides; saying so in the description keeps it neutral.",
+  "row": 60
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Suicides",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Suicide is a top-10 cause of death. CDC.",
+  "data_issue": "Chart has only 3 points. Add the rate series.",
+  "row": 61
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Americans still die of overdoses",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same series as the overdose card, reframed per day. Show one overdose card and mention '~190 a day' in its description.",
+  "keep_instead": "Overdose deaths fell for a third straight year",
+  "row": 62
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Homeless on a single night",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Homelessness is a major social indicator. HUD point-in-time count.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "The 2024 spike was partly migrant shelter stays, which is politically sensitive. Point-in-time counts have known method limits.",
+  "row": 63
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Median age of first-time homebuyers",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Housing affordability is critical, but this is NAR's (an industry group's) low-response survey, and the jump to 40 is questioned as a sampling artifact.",
+  "keep_instead": "Typical home costs 5 times the typical income",
+  "flags": [
+   "spin"
+  ],
+  "row": 64
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "First-time buyers' share of the market",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "NAR survey, overlapping with the affordability card. Only 3 points.",
+  "keep_instead": "Typical home costs 5 times the typical income",
+  "row": 65
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "12th-grade reading and math scores",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Achievement at the end of high school is core. NAEP is the gold standard.",
+  "data_issue": "Big number says 'reading and math' but the chart is reading only.",
+  "row": 66
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Of seniors lack basic math skills",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same NAEP 12th-grade assessment as the 12th-grade scores card. Use as description.",
+  "keep_instead": "12th-grade reading and math scores",
+  "row": 67
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Of seniors ready for college-level reading",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same NAEP 12th-grade assessment. Note that NAEP 'Proficient' is not the same as 'college-ready', which is contested framing.",
+  "keep_instead": "12th-grade reading and math scores",
+  "flags": [
+   "spin"
+  ],
+  "row": 68
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Eighth graders who really enjoy science",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Attitude survey item ('enjoy science'), two data points. Not a wellbeing outcome.",
+  "keep_instead": "12th-grade reading and math scores",
+  "row": 69
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Adults with obesity",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Obesity drives diabetes, heart disease and cancer. CDC NHANES.",
+  "data_issue": "DATA BUG: chart (6.1→16.4) is the WORLD obesity series, not US (should run ~23%→40%).",
+  "row": 70
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Adults with high blood pressure",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Hypertension is a leading risk factor, but prevalence is flat (~45–48%) since 2000. The meaningful trend is control, which has worsened since about 2014.",
+  "better_measure": "Share of adults with hypertension whose blood pressure is controlled (CDC NHANES)",
+  "row": 71
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "People with no health insurance",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same ACS data as 'Uninsured rate is about half its 2010 level'. Show one card.",
+  "keep_instead": "Uninsured rate is about half its 2010 level",
+  "row": 72
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "High schoolers persistently sad or hopeless",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Teen mental health is a major concern. CDC YRBS.",
+  "row": 73
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "US rank in the World Happiness Report",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Wellbeing matters, but rank moves with other countries' scores. The US score itself is the better measure.",
+  "better_measure": "US average life evaluation (Cantril ladder) score, Gallup World Poll / World Happiness Report",
+  "row": 74
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Daily reading for pleasure since 2004",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Leisure reading is a cultural habit, not a wellbeing outcome. Two data points from a single study. Overlaps with the 13-year-olds reading card.",
+  "keep_instead": "Few 13-year-olds read for fun almost every day",
+  "row": 75
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Households facing food insecurity",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Food insecurity directly affects about 1 in 7 households. USDA ERS.",
+  "data_issue": "USDA ended this annual report after the 2024 data, so check future availability.",
+  "row": 76
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Credit card debt",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Household financial stress matters, but nominal total balances set a 'record' almost every year because of inflation and population growth.",
+  "better_measure": "Share of credit card balances 90+ days delinquent (NY Fed) or household debt-service ratio (Federal Reserve)",
+  "flags": [
+   "spin"
+  ],
+  "row": 77
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Student loan debt",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Nominal aggregate debt, same weakness as the credit-card card. Student debt is also politically charged (forgiveness). Fold into one household-debt-stress card.",
+  "keep_instead": "Credit card debt",
+  "better_measure": "Student loan delinquency rate (NY Fed)",
+  "flags": [
+   "contested"
+  ],
+  "row": 78
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Hottest year on record for the lower 48",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "US temperature trend, NOAA. Overlaps with the global temperature card but gives the US view.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Climate measurement is solid; some partisans dispute the framing. Keep it purely descriptive.",
+  "row": 79
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Fewer birds in the US and Canada since 1970",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Peer-reviewed estimate (Science 2019) of a large-scale biodiversity loss: about 3 billion birds.",
+  "data_issue": "Only 2 data points.",
+  "row": 80
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Newborn syphilis rose for a 12th straight year",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "About 4,000 cases a year. Serious but narrow.",
+  "better_measure": "Overall STI rates (CDC) if STIs are wanted",
+  "row": 81
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Alcohol death rate for adults 45+ up 29% since 2014",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Alcohol is a major killer, but limiting the series to ages 45+ looks arbitrary.",
+  "better_measure": "All-ages age-adjusted alcohol-induced death rate (CDC NCHS)",
+  "row": 82
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Motorcyclist deaths nearly tripled since 1997",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-group of traffic deaths. Helmet laws are a policy debate.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "row": 83
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Few 13-year-olds read for fun almost every day",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Reading for fun is a habit, not an outcome. Literacy skill is the outcome that matters.",
+  "better_measure": "Adults with low literacy (PIAAC Level 1 or below, NCES), or NAEP long-term-trend reading scores for 9/13-year-olds",
+  "row": 84
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Western monarch butterflies down 99% since 1997",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Single species, volunteer count, swings wildly (233k in 2023). The bird-population card is the broad measure.",
+  "keep_instead": "Fewer birds in the US and Canada since 1970",
+  "row": 85
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Typical home costs 5 times the typical income",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Housing affordability is a top living-cost issue. Harvard JCHS.",
+  "better_measure": "Also consider share of renter households cost-burdened (>30% of income on housing), Harvard JCHS / Census ACS",
+  "data_issue": "Only 4 data points.",
+  "row": 86
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Reported losses to scams hit a record",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Fraud affects many people, but reported losses rise with reporting and are nominal.",
+  "better_measure": "Share of adults experiencing fraud or identity theft (BJS NCVS Identity Theft Supplement)",
+  "flags": [
+   "spin"
+  ],
+  "row": 87
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Cases of a drug-resistant fungus keep climbing",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "One fungus is niche, but drug resistance overall is a major threat.",
+  "better_measure": "Deaths from antimicrobial-resistant infections (CDC AR Threats Report, or IHME/GRAM for the world)",
+  "row": 88
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Chronic absence is still far above pre-2020",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Chronic absence predicts dropout and learning loss. Source is AEI, a think tank; cite US Dept of Education data if possible.",
+  "better_measure": "US Dept of Education EDFacts chronic absenteeism",
+  "row": 89
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Childhood obesity keeps climbing",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Childhood obesity is a major health trend. CDC NHANES.",
+  "row": 90
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "13-year-olds' math scores fell sharply since 2012",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "NAEP long-term trend is the best long-run US learning measure (since 1973).",
+  "row": 91
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Fall deaths among older adults keep rising",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Falls are a leading injury killer of older adults, but counts rise because the population is aging.",
+  "better_measure": "Age-adjusted fall death rate, adults 65+ (CDC NCHS)",
+  "flags": [
+   "spin"
+  ],
+  "row": 92
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Preterm births are up from their 2014 low",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Preterm birth is a leading cause of infant death and disability. CDC NCHS. The trend is modest.",
+  "row": 93
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Uterine cancer death rate rose a third since 2000",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-statistic of cancer, cherry-picked as one of the few rising cancers.",
+  "keep_instead": "Cancer death rate since its 1991 peak",
+  "better_measure": "If a 'bad' cancer trend is wanted: early-onset (under 50) cancer incidence (NCI SEER / ACS)",
+  "row": 94
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Americans spend less time socializing",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Social isolation affects health (Surgeon General advisory). BLS American Time Use Survey.",
+  "row": 95
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "E-bike and e-scooter injuries quadrupled since 2017",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Injuries rise mainly because more people ride e-bikes. Niche product category.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "row": 96
+ },
+ {
+  "region": "us",
+  "mood": "bad",
+  "title": "Large-truck crash deaths up 58% from 2009 low",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-category of traffic deaths.",
+  "keep_instead": "Driving is about 20 times safer per mile than in 1921",
+  "row": 97
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Kids dying before age 5",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Child mortality is among the most important global indicators. UN IGME.",
+  "row": 98
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Guinea worm is nearly eradicated",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Near-eradication is a real milestone, but at 10 cases it's no longer a disease burden. Fold into one neglected-tropical-diseases card.",
+  "keep_instead": "Have wiped out at least one tropical disease",
+  "row": 99
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Solar panel prices since 1976",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "A product price is not a wellbeing outcome, though cheap clean energy matters.",
+  "better_measure": "Share of world electricity from low-carbon sources (Ember / IEA), or keep as one 'clean energy got cheap' card combined with batteries",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "Energy policy is politically charged. Keep it factual.",
+  "row": 100
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Battery pack prices since 2010",
+  "verdict": "merge",
+  "importance": 2,
+  "reason": "Commercial battery price (BNEF). Same story as solar prices.",
+  "keep_instead": "Solar panel prices since 1976",
+  "data_issue": "Title says 'pack' prices but the chart label says 'cell' price.",
+  "row": 101
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Of humanity lives in extreme poverty",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Extreme poverty is a core indicator. World Bank.",
+  "data_issue": "The 1950 point (60%) comes from a different definition and poverty line than the 2024 $3/day figure.",
+  "row": 102
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Workers living in extreme poverty",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Near-duplicate of extreme poverty (ILO working-poor subset).",
+  "keep_instead": "Of humanity lives in extreme poverty",
+  "row": 103
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Hunger fell for a third straight year",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Hunger is core. FAO SOFI.",
+  "data_issue": "Chart covers only 2022–2025. SOFI has the series from 2005 (and long-run from 1990s).",
+  "row": 104
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "People facing food insecurity",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Overlaps with hunger. Moderate/severe food insecurity can go in the hunger card's description.",
+  "keep_instead": "Hunger fell for a third straight year",
+  "row": 105
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Hungry people in Asia since 2010",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Regional sub-statistic of world hunger.",
+  "keep_instead": "Hunger fell for a third straight year",
+  "row": 106
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Child stunting is down by a third since 2000",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Child stunting is a key nutrition outcome with lifelong effects. UNICEF/WHO/WB.",
+  "row": 107
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Global life expectancy",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Headline global health measure.",
+  "data_issue": "Only 3 data points.",
+  "row": 108
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Maternal deaths since 2000",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Maternal deaths are core. The maternal mortality ratio (per 100k births) would be a better measure than raw counts.",
+  "better_measure": "Maternal mortality ratio per 100k live births (WHO/MMEIG)",
+  "row": 109
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Saved by vaccines in 50 years",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Modeled counterfactual, and cumulative charts always go up. Measured vaccine coverage is the stronger card. Keep '154M lives saved' as description text.",
+  "keep_instead": "Most babies now get the basic DTP vaccine",
+  "flags": [
+   "spin"
+  ],
+  "row": 110
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Saved by measles vaccines since 1974",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Sub-statistic of lives saved by vaccines (modeled, cumulative).",
+  "keep_instead": "Most babies now get the basic DTP vaccine",
+  "row": 111
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Smallpox cases since 1977",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Historic eradication of a disease that killed about 300M in the 20th century. Static since 1977 but a real long-run achievement.",
+  "row": 112
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Drop in wild polio since 1988",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Polio near-eradication. GPEI/WHO.",
+  "data_issue": "Vaccine-derived polio cases now outnumber wild cases, so mention them for completeness.",
+  "row": 113
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Give kids malaria vaccines",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Number of countries rolling out a vaccine is a process input, not an outcome.",
+  "keep_instead": "Malaria deaths",
+  "row": 114
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Saved from malaria since 2000",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Chart is the same malaria-deaths series as 'Malaria deaths'. '14M saved' is modeled. Show one malaria card.",
+  "keep_instead": "Malaria deaths",
+  "row": 115
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Certified malaria-free",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Count of certified countries is a weak, process-style measure.",
+  "keep_instead": "Malaria deaths",
+  "row": 116
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Reported under 1,000 malaria cases",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Two data points, country-count measure.",
+  "keep_instead": "Malaria deaths",
+  "row": 117
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "AIDS deaths since the 2004 peak",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "AIDS deaths are a major global health indicator. UNAIDS.",
+  "row": 118
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "New HIV infections since the mid-1990s peak",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "New HIV infections are a core epidemic indicator. UNAIDS.",
+  "data_issue": "Same series as 'New HIV infections' on the bad side. Show one card.",
+  "row": 119
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Tuberculosis deaths since 2015",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same series as 'Tuberculosis deaths'. Show one TB card.",
+  "keep_instead": "Tuberculosis deaths",
+  "row": 120
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Have wiped out at least one tropical disease",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Neglected tropical diseases matter. The chart already shows the better measure, but the big number is a country count.",
+  "better_measure": "People requiring NTD interventions (WHO), 2.19B in 2010 to 1.41B in 2024, as the big number",
+  "data_issue": "Big number (63 countries) doesn't match the chart (people needing treatment).",
+  "row": 121
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Adults use tobacco",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Tobacco is a leading global killer. WHO.",
+  "row": 122
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Have safely managed drinking water",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Safe drinking water is basic. WHO/UNICEF JMP.",
+  "row": 123
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Road death rate",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Road deaths kill about 1.2M a year. The rate per person is the right measure.",
+  "row": 124
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Adults who can read",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Literacy is core.",
+  "row": 125
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Enrolled in school since 2015",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Girls' education is important, but enrollment counts grow with population.",
+  "better_measure": "Girls' secondary completion rate or gender parity index (UNESCO UIS)",
+  "row": 126
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Children in child labour",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Child labour is a core child-welfare indicator. ILO/UNICEF.",
+  "row": 127
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Young women married as children",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Child marriage harms health and education. UNICEF.",
+  "data_issue": "Only 2 points. UNICEF has a longer series.",
+  "row": 128
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "People are online",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Internet access is now a UN SDG indicator for opportunity. Less directly tied to survival than the other cards.",
+  "row": 129
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "People with electricity",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Electricity access is basic infrastructure. IEA/World Bank.",
+  "row": 130
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "The ozone layer is recovering",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Ozone recovery is a major environmental success with health impact (UV/skin cancer). WMO/UNEP.",
+  "row": 131
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Still sell leaded petrol",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Ending leaded petrol was a major health win. A completed policy milestone, not an ongoing trend.",
+  "better_measure": "Global blood lead levels or lead-attributable deaths (IHME GBD) for a health outcome",
+  "row": 132
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "China's fine-particle air pollution since 2014",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Air pollution is the largest environmental health risk, but one country's improvement is cherry-picked for a world card.",
+  "better_measure": "Global population-weighted PM2.5 exposure, or deaths attributable to air pollution (IHME GBD / State of Global Air)",
+  "flags": [
+   "spin"
+  ],
+  "row": 133
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Tropical rainforest loss fell",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same forest-loss series as 'Tropical rainforest lost'. A one-year drop from the 2024 fire-driven record is not a long-run improvement.",
+  "keep_instead": "Tropical rainforest lost",
+  "flags": [
+   "spin"
+  ],
+  "row": 134
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "South Atlantic humpbacks recovered",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "One whale population. A curiosity.",
+  "keep_instead": "Average drop in wildlife populations since 1970",
+  "row": 135
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Wild tigers",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Single species, 2 points. Part of the rise reflects better survey methods.",
+  "keep_instead": "Species keep sliding toward extinction",
+  "row": 136
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Rinderpest was eradicated",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Cattle disease eradicated in 2011. Not a human-wellbeing trend people would recognize.",
+  "row": 137
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Nuclear warheads",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Nuclear arsenals are a catastrophic-risk indicator. FAS.",
+  "row": 138
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Forced displacement fell for the first time in a decade",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same UNHCR series as 'People forced from their homes'. A one-year dip from a record high.",
+  "keep_instead": "People forced from their homes",
+  "flags": [
+   "spin"
+  ],
+  "row": 139
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "People at risk of trachoma blindness fell 94%",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Trachoma is one NTD. Fold into the NTD card.",
+  "keep_instead": "Have wiped out at least one tropical disease",
+  "row": 140
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Sleeping sickness nearly wiped out",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Sleeping sickness is one NTD. Fold into the NTD card.",
+  "keep_instead": "Have wiped out at least one tropical disease",
+  "row": 141
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Reading a human genome got 99.999% cheaper",
+  "verdict": "cut",
+  "importance": 1,
+  "reason": "Technology cost curiosity. Doesn't directly affect most people's lives.",
+  "row": 142
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Global murder rate fell a quarter since 2000",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Global homicide rate is a core safety indicator. UNODC.",
+  "row": 143
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Farms grow three times more grain per acre than in 1961",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Crop yields are an input to food security, not the outcome itself.",
+  "better_measure": "Food supply per person, kcal/day (FAO Food Balance Sheets)",
+  "row": 144
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Three in four people now cook with clean fuels",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Household air pollution from dirty fuels kills millions. WHO.",
+  "row": 145
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Most babies now get the basic DTP vaccine",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Basic vaccine coverage is a core child-health indicator. WHO/UNICEF.",
+  "data_issue": "Flat since about 2010 (83→85%).",
+  "row": 146
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Death rate from diarrhoea fell 58% since 2000",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Diarrhoeal disease is a major child killer. WHO/IHME.",
+  "row": 147
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Newborn tetanus deaths fell 99% since 1988",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Narrow sub-statistic of child mortality and vaccination.",
+  "keep_instead": "Kids dying before age 5",
+  "row": 148
+ },
+ {
+  "region": "world",
+  "mood": "good",
+  "title": "Disaster deaths far below 1920s levels",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Disaster deaths, as decade averages, are the right long-run measure. EM-DAT.",
+  "row": 149
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Wars involving states hit a record",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Conflict count is a weak proxy: many small conflicts count the same as big wars. Deaths are the key measure.",
+  "keep_instead": "People killed in conflict",
+  "row": 150
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People killed in conflict",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Conflict deaths are the core war indicator. UCDP/PRIO.",
+  "row": 151
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Wars between countries doubled",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Count of interstate wars. Fold into the conflict-deaths card.",
+  "keep_instead": "People killed in conflict",
+  "row": 152
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Civilians killed in targeted violence",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "One-sided violence is a separate UCDP category but the same war story. The 2025 spike is mostly Sudan. Use as description.",
+  "keep_instead": "People killed in conflict",
+  "row": 153
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People forced from their homes",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Forced displacement affects about 118M people. UNHCR.",
+  "row": 154
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Displaced inside Sudan",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "A single country's crisis is a news item, not a long-run world trend. Covered by the displacement card.",
+  "keep_instead": "People forced from their homes",
+  "row": 155
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "China's nuclear warheads",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Sub-statistic of global nuclear stockpiles. Singling out one country on a nonpartisan site invites geopolitical framing.",
+  "keep_instead": "Nuclear warheads",
+  "flags": [
+   "contested"
+  ],
+  "row": 156
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Children live on under $3 a day",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Near-duplicate of extreme poverty.",
+  "keep_instead": "Of humanity lives in extreme poverty",
+  "data_issue": "DATA BUG: chart is ALL people under $3/day (identical to the extreme-poverty series), not children, and it shows an improving trend on a 'bad' card.",
+  "row": 157
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "The 11 hottest years on record: 2015 to 2025",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Global temperature is the headline climate indicator. WMO.",
+  "flags": [
+   "contested"
+  ],
+  "data_issue": "The measurement is not in dispute; keep the wording strictly descriptive.",
+  "row": 158
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "CO₂ in the air hit a record",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "CO₂ concentration is the driver of warming. WMO/NOAA.",
+  "row": 159
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Of coral reefs hit by bleaching heat",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Coral reefs support fisheries and coasts for hundreds of millions of people. NOAA/ICRI.",
+  "data_issue": "Only 4 points, one per global bleaching event.",
+  "row": 160
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Glacier loss over three years",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Glacier loss is a sub-indicator of warming and contributes to sea-level rise. Fold into the sea-level card.",
+  "keep_instead": "Seas are about 25 cm higher than in 1880",
+  "row": 161
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Ocean heat content",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Ocean heat is abstract to most readers. Same warming story as global temperature.",
+  "keep_instead": "The 11 hottest years on record: 2015 to 2025",
+  "row": 162
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Displaced by disasters in one year",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Displacement counts include preemptive evacuations, which are often a success that saves lives, plus better reporting. That contradicts falling disaster deaths and spins the story.",
+  "keep_instead": "Disaster deaths far below 1920s levels",
+  "flags": [
+   "spin"
+  ],
+  "data_issue": "Big number (45.8M, 2024) is not on the chart (ends 2023 at 26.4).",
+  "row": 163
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Average drop in wildlife populations since 1970",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "The Living Planet Index is the best-known biodiversity measure, but it's often misread as '73% fewer animals'. It's an average of population trends, and the method is debated.",
+  "flags": [
+   "spin"
+  ],
+  "row": 164
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Freshwater wildlife since 1970",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Sub-index of the Living Planet Index.",
+  "keep_instead": "Average drop in wildlife populations since 1970",
+  "row": 165
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Tropical rainforest lost",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Tropical forest loss is a major biodiversity and climate indicator. WRI/GFW.",
+  "row": 166
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "At risk of extinction",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Chart is the same IUCN Red List Index as 'Species keep sliding toward extinction'. '1M species' is a single 2019 IPBES estimate.",
+  "keep_instead": "Species keep sliding toward extinction",
+  "row": 167
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Of fish stocks are overfished",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Overfishing affects food security for billions. FAO.",
+  "row": 168
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Hungry people in Africa",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Rising hunger in Africa is the key exception to global progress. FAO SOFI.",
+  "row": 169
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People can't afford a healthy diet",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Food cost relative to income is a key living cost. FAO SOFI.",
+  "data_issue": "Chart shows improvement (38.4%→31.9%) on a 'bad' card. Make clear the level is the bad part.",
+  "row": 170
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Children died before age 5",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same topic as 'Kids dying before age 5' (count vs rate). Put the slowdown note in that card.",
+  "keep_instead": "Kids dying before age 5",
+  "row": 171
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Malaria deaths",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Malaria kills about 600k a year, mostly children. WHO.",
+  "row": 172
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Tuberculosis deaths",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "TB is the top infectious killer. WHO.",
+  "row": 173
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "New HIV infections",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same UNAIDS series as 'New HIV infections since the mid-1990s peak'.",
+  "keep_instead": "New HIV infections since the mid-1990s peak",
+  "row": 174
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People with HIV not on treatment",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Treatment coverage belongs with AIDS deaths. The chart improves (24.9M→8.9M) yet sits on the 'bad' side.",
+  "keep_instead": "AIDS deaths since the 2004 peak",
+  "flags": [
+   "spin"
+  ],
+  "row": 175
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Measles cases",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Measles is an important indicator, but the chart shows a 70% drop since 2000 while the card frames it as bad using a 2019 baseline.",
+  "better_measure": "Measles deaths (WHO/IHME), or MCV1/MCV2 coverage, with an honest long-run framing",
+  "flags": [
+   "spin"
+  ],
+  "row": 176
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Road deaths a year",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same WHO data as 'Road death rate' (count vs rate).",
+  "keep_instead": "Road death rate",
+  "row": 177
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Adults with obesity",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Obesity is a major NCD driver. NCD-RisC/WHO.",
+  "row": 178
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Adults with diabetes",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Diabetes is a major disease burden. NCD-RisC.",
+  "better_measure": "Age-standardized prevalence to remove the effect of aging",
+  "data_issue": "Chart is crude prevalence, which rises with aging.",
+  "row": 179
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People lack safe drinking water",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Same JMP data as 'Have safely managed drinking water'.",
+  "keep_instead": "Have safely managed drinking water",
+  "row": 180
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "People lack safe sanitation",
+  "verdict": "keep",
+  "importance": 5,
+  "reason": "Sanitation is basic for health. WHO/UNICEF JMP.",
+  "row": 181
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Autocracies now outnumber democracies (87)",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Political freedom affects billions, but a country count treats Tuvalu like India. Classification also gets politicized, including over the US rating.",
+  "better_measure": "Share of world population living in democracies (V-Dem Regimes of the World, via Our World in Data)",
+  "flags": [
+   "contested"
+  ],
+  "row": 182
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Journalists killed",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "About 130 deaths, from an advocacy NGO. Recent totals are dominated by Gaza, which makes the card contentious on a nonpartisan site.",
+  "keep_instead": "Autocracies now outnumber democracies (87)",
+  "better_measure": "Press freedom / freedom of expression index (V-Dem) if wanted",
+  "flags": [
+   "contested"
+  ],
+  "row": 183
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Internet shutdowns",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Counts from an advocacy NGO. Many are short regional shutdowns. Niche.",
+  "keep_instead": "Autocracies now outnumber democracies (87)",
+  "row": 184
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Children doing hazardous work",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Sub-statistic of child labour. The chart improves (170M→54M) yet sits on the 'bad' side.",
+  "keep_instead": "Children in child labour",
+  "flags": [
+   "spin"
+  ],
+  "row": 185
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Children and youth out of school",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Out-of-school children is a core education indicator. UNESCO.",
+  "better_measure": "Out-of-school rate rather than count",
+  "row": 186
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Acute hunger has more than doubled since 2016",
+  "verdict": "reframe",
+  "importance": 4,
+  "reason": "Acute hunger matters, but GRFC has expanded the number of countries and people analyzed, so 'doubled since 2016' partly reflects wider coverage.",
+  "better_measure": "Share of analysed population in IPC Phase 3+ (GRFC), or fold into the hunger card",
+  "flags": [
+   "spin"
+  ],
+  "row": 187
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Record number of children harmed in war",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "UN-verified counts depend on access and verification capacity. Three points. The same war story as conflict deaths.",
+  "keep_instead": "People killed in conflict",
+  "row": 188
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Dengue cases hit a record",
+  "verdict": "keep",
+  "importance": 3,
+  "reason": "Dengue threatens about half the world. Reported cases also reflect better surveillance.",
+  "better_measure": "Also consider dengue deaths or IHME estimated incidence",
+  "row": 189
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Cholera deaths hit their highest since 1999",
+  "verdict": "cut",
+  "importance": 2,
+  "reason": "Three points, badly undercounted. Narrow. Water and sanitation cards cover the root cause.",
+  "keep_instead": "People lack safe sanitation",
+  "row": 190
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Methane in the air hit a record",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Second greenhouse gas. Fold into the CO₂/greenhouse-gas card.",
+  "keep_instead": "CO₂ in the air hit a record",
+  "row": 191
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Arctic winter sea ice hit a record low",
+  "verdict": "merge",
+  "importance": 3,
+  "reason": "Another warming sub-indicator. Fold into the temperature card.",
+  "keep_instead": "The 11 hottest years on record: 2015 to 2025",
+  "row": 192
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Seas are about 25 cm higher than in 1880",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Sea-level rise threatens coastal populations. NASA/CSIRO.",
+  "row": 193
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Summer heat killed over 60,000 in Europe",
+  "verdict": "reframe",
+  "importance": 3,
+  "reason": "Heat deaths matter, but Europe-only with 3 modeled points is narrow for a world card.",
+  "better_measure": "Global heat-related deaths (Lancet Countdown) or heat-related deaths among people 65+ worldwide",
+  "row": 194
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Species keep sliding toward extinction",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "IUCN Red List Index is a robust measure of extinction risk.",
+  "row": 195
+ },
+ {
+  "region": "world",
+  "mood": "bad",
+  "title": "Extreme poverty is rising in Sub-Saharan Africa",
+  "verdict": "keep",
+  "importance": 4,
+  "reason": "Rising extreme poverty in Sub-Saharan Africa is the key exception to global poverty progress. World Bank.",
+  "row": 196
+ }
+]
