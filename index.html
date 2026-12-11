@@ -113,6 +113,7 @@ a.card{color:inherit;text-decoration:none}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .ccat{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:7px}
 .ccat i{width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.ccat .yrs{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--chip);border:1px solid var(--line);color:var(--mute);font-variant-numeric:tabular-nums}
 .cnum{font:600 40px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;color:var(--acc);white-space:nowrap;font-variant-numeric:tabular-nums}
 .cnum small{font-size:15px;color:var(--mute);font-weight:500;letter-spacing:0;margin-left:5px}
 .ct{font:600 17px/1.3 "Inter Tight",sans-serif;letter-spacing:-.01em;margin:0}
@@ -161,6 +162,13 @@ a.card{color:inherit;text-decoration:none}
         <span class="th"></span>
         <button id="m-good" data-v="good" aria-pressed="true"><i></i>Getting better</button>
         <button id="m-bad" data-v="bad" aria-pressed="false"><i></i>Getting worse</button>
+      </div>
+      <div class="seg span" id="span" style="--n:4;--x:0" role="group" aria-label="Time span">
+        <span class="th"></span>
+        <button data-v="all" aria-pressed="true">Any span</button>
+        <button data-v="long" aria-pressed="false" title="Trends covering 50 years or more">50+ yrs</button>
+        <button data-v="dec" aria-pressed="false" title="Trends covering 11 to 49 years">Decades</button>
+        <button data-v="recent" aria-pressed="false" title="Trends covering 10 years or less">Recent</button>
       </div>
     </div>
   </section>
@@ -404,9 +412,9 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const root=document.documentElement,hostTheme=root.getAttribute("data-theme");
-let S={r:"us",m:"good",cat:"All",q:"",f:0,t:"auto"};
-try{const s=JSON.parse(localStorage.getItem("sot")||"{}");if(s.r in D)S.r=s.r;if(s.m==="good"||s.m==="bad")S.m=s.m;if(["auto","light","dark"].includes(s.t))S.t=s.t}catch(e){}
-const save=()=>{try{localStorage.setItem("sot",JSON.stringify({r:S.r,m:S.m,t:S.t}))}catch(e){}};
+let S={r:"us",m:"good",cat:"All",q:"",f:0,t:"auto",sp:"all"};
+try{const s=JSON.parse(localStorage.getItem("sot")||"{}");if(s.r in D)S.r=s.r;if(s.m==="good"||s.m==="bad")S.m=s.m;if(["auto","light","dark"].includes(s.t))S.t=s.t;if(["all","long","dec","recent"].includes(s.sp))S.sp=s.sp}catch(e){}
+const save=()=>{try{localStorage.setItem("sot",JSON.stringify({r:S.r,m:S.m,t:S.t,sp:S.sp}))}catch(e){}};
 
 function applyTheme(){
   if(S.t==="auto"){hostTheme?root.setAttribute("data-theme",hostTheme):root.removeAttribute("data-theme")}else root.setAttribute("data-theme",S.t);
@@ -438,7 +446,10 @@ function scale(vals){
 }
 
 const all=()=>D[S.r][S.m];
-const list=()=>{const q=S.q.trim().toLowerCase();return all().map((d,i)=>({d,i})).filter(o=>(S.cat==="All"||o.d[0]===S.cat)&&(!q||o.d.slice(0,7).join(" ").toLowerCase().includes(q)))};
+const spanYrs=d=>{const c=d[7]||"";if(!c.startsWith("t:"))return 0;const y=c.slice(2).split(",").map(p=>+p.split(":")[0]);return y[y.length-1]-y[0]};
+const spanBand=d=>{const n=spanYrs(d);return n>=50?"long":n>10?"dec":"recent"};
+const spanOk=d=>S.sp==="all"||spanBand(d)===S.sp;
+const list=()=>{const q=S.q.trim().toLowerCase();return all().map((d,i)=>({d,i})).filter(o=>spanOk(o.d)&&(S.cat==="All"||o.d[0]===S.cat)&&(!q||o.d.slice(0,7).join(" ").toLowerCase().includes(q)))};
 const num=(v,u)=>esc(v)+(u?"<small>"+esc(u)+"</small>":"");
 
 function setSeg(el,v){[...el.querySelectorAll("button")].forEach((b,i)=>{const on=b.dataset.v===v;b.setAttribute("aria-pressed",on);if(on)el.style.setProperty("--x",i)})}
@@ -531,18 +542,18 @@ function feat(a){
 }
 
 function chips(){
-  const a=all(),cats={};a.forEach(d=>cats[d[0]]=(cats[d[0]]||0)+1);
+  const a=all().filter(spanOk),cats={};a.forEach(d=>cats[d[0]]=(cats[d[0]]||0)+1);
   if(S.cat!=="All"&&!cats[S.cat])S.cat="All";
   $("#chips").innerHTML=["All",...Object.keys(cats).sort()].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c===S.cat}">${esc(c)}<span>${c==="All"?a.length:cats[c]}</span></button>`).join("");
 }
 
 function grid(){
   const L=list(),g=$("#grid");
-  g.innerHTML=L.length?L.map((o,k)=>{const d=o.d,u=safeUrl(d[8]);return`<${u?"a":"button"} class="card${o.i===S.f?" on":""}" data-i="${o.i}" style="--i:${Math.min(k,24)}"${u?` href="${esc(u)}" target="_blank" rel="noopener" title="Open the source: ${esc(d[5])}"`:""}><span class="ccat"><i></i>${esc(d[0])}</span><span class="cnum">${num(d[1],d[2])}</span><h3 class="ct">${esc(d[3])}</h3>${d[4]?`<p class="cd">${esc(d[4])}</p>`:""}${mini(d)}<span class="cs"><span>${esc(d[5])}${u?' <i class="ext" aria-hidden="true">↗</i>':""}</span><b>${esc(d[6])}</b></span></${u?"a":"button"}>`}).join(""):`<p class="empty">No stats match that search.</p>`;
+  g.innerHTML=L.length?L.map((o,k)=>{const d=o.d,u=safeUrl(d[8]);return`<${u?"a":"button"} class="card${o.i===S.f?" on":""}" data-i="${o.i}" style="--i:${Math.min(k,24)}"${u?` href="${esc(u)}" target="_blank" rel="noopener" title="Open the source: ${esc(d[5])}"`:""}><span class="ccat"><i></i>${esc(d[0])}${spanYrs(d)?`<span class="yrs" title="Years covered by the trend">${spanYrs(d)} yrs</span>`:""}</span><span class="cnum">${num(d[1],d[2])}</span><h3 class="ct">${esc(d[3])}</h3>${d[4]?`<p class="cd">${esc(d[4])}</p>`:""}${mini(d)}<span class="cs"><span>${esc(d[5])}${u?' <i class="ext" aria-hidden="true">↗</i>':""}</span><b>${esc(d[6])}</b></span></${u?"a":"button"}>`}).join(""):`<p class="empty">No stats match these filters yet.</p>`;
 }
 
 function render(swap){
-  document.body.dataset.m=S.m;setSeg($("#reg"),S.r);setSeg($("#mode"),S.m);chips();
+  document.body.dataset.m=S.m;setSeg($("#reg"),S.r);setSeg($("#mode"),S.m);setSeg($("#span"),S.sp);chips();
   const g=$("#grid");
   if(swap&&!reduce){g.classList.add("swap");setTimeout(()=>{grid();g.classList.remove("swap")},170)}else grid();
   feat(true);save();
@@ -557,6 +568,7 @@ function restartBar(){
 
 $("#theme").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;S.t=b.dataset.t;applyTheme();save();setTimeout(drawFig,50)});
 $("#reg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===S.r)return;S.r=b.dataset.v;S.f=0;S.cat="All";render(true)});
+$("#span").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===S.sp)return;S.sp=b.dataset.v;S.cat="All";render(true)});
 $("#mode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===S.m)return;S.m=b.dataset.v;S.f=0;S.cat="All";render(true)});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;S.cat=b.dataset.c;chips();grid()});
 $("#q")?.addEventListener("input",e=>{S.q=e.target.value;grid()});
