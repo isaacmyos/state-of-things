@@ -32,15 +32,17 @@ main,header,footer{position:relative;z-index:1}
 .top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
 .logo{display:flex;align-items:center;gap:10px;font:600 17px/1 "Inter Tight",sans-serif;letter-spacing:-.01em}
 .mark{width:26px;height:26px;flex:none;display:block}
-@media(max-width:520px){.logo .wm{display:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.feat[hidden]{display:none!important}
+@media(max-width:520px){.logo{font-size:14px;white-space:nowrap}}
 .theme{display:flex;gap:2px;padding:3px;border-radius:999px;background:var(--chip);border:1px solid var(--line)}
 .theme button{width:36px;height:32px;border:0;border-radius:999px;background:none;color:var(--mute);cursor:pointer;display:grid;place-items:center;transition:background .2s,color .2s}
 .theme button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08),0 0 0 1px var(--line)}
 .theme svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:24px 40px;padding:clamp(20px,4.5vw,52px) 0 28px}
+.hero{display:flex;padding:clamp(20px,4vw,40px) 0 8px}
 h1{font:600 clamp(36px,5.2vw,58px)/1.04 "Inter Tight",sans-serif;letter-spacing:-.035em;margin:0;text-wrap:balance}
 .sub{color:var(--mute);margin:14px 0 0;max-width:56ch;font-size:17px}
-.ctrls{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.ctrls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .seg{position:relative;display:inline-grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:4px}
 .seg button{position:relative;z-index:1;border:0;background:none;padding:0 20px;height:44px;border-radius:999px;cursor:pointer;font-weight:500;color:var(--mute);transition:color .25s;white-space:nowrap}
 .seg button[aria-pressed=true]{color:var(--ink)}
@@ -102,7 +104,11 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .grid.swap{opacity:0;transform:translateY(6px)}
 .card{position:relative;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:22px 22px 18px;cursor:pointer;display:flex;flex-direction:column;gap:10px;transition:transform .25s cubic-bezier(.2,.7,.2,1),border-color .25s,box-shadow .25s;animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 22ms)}
 .card:hover{transform:translateY(-3px);border-color:color-mix(in oklab,var(--acc) 45%,var(--line));box-shadow:0 12px 30px -18px color-mix(in oklab,var(--acc) 60%,transparent)}
-.card.on{border-color:var(--acc)}
+
+a.card{color:inherit;text-decoration:none}
+.card .ext{font-style:normal;opacity:.7}
+.fsrc a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:color-mix(in oklab,currentColor 40%,transparent)}
+.fsrc a:hover{color:var(--acc)}
 @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .ccat{font-size:13px;color:var(--mute);display:flex;align-items:center;gap:7px}
 .ccat i{width:6px;height:6px;border-radius:50%;background:var(--acc)}
@@ -126,7 +132,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .empty{grid-column:1/-1;padding:60px 0;text-align:center;color:var(--mute)}
 .foot{border-top:1px solid var(--line);padding-block:28px 40px;color:var(--mute);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.fig{min-height:240px}}
-@media(max-width:760px){.hero{grid-template-columns:1fr}.ctrls{align-items:stretch}.seg{display:grid}.seg button,.seg.mode button{padding:0 10px}.search{margin-left:0;width:100%}.search input{width:100%}}
+@media(max-width:760px){.ctrls{flex-direction:column;align-items:stretch;width:100%}.seg{display:grid}.seg button,.seg.mode button{padding:0 10px}.search{margin-left:0;width:100%}.search input{width:100%}}
 @media(max-width:420px){.fnum{font-size:54px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.draw{stroke-dashoffset:0}.fade{opacity:1}}
 </style>
@@ -143,10 +149,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 </header>
 <main class="wrap">
   <section class="hero">
-    <div>
-      <h1>Is the world getting better?</h1>
-      <p class="sub">Long-run trends in health, wealth, safety and the planet: what's improving, and what isn't. 173 numbers on the United States and the world, each with its source, counting the bad news as well as the good.</p>
-    </div>
+    <h1 class="sr">Is the world getting better?</h1>
     <div class="ctrls">
       <div class="seg" id="reg" style="--n:2;--x:0" role="group" aria-label="Region">
         <span class="th"></span>
@@ -161,7 +164,7 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
     </div>
   </section>
 
-  <section class="feat" id="feat" aria-live="polite">
+  <section class="feat" id="feat" hidden>
     <div class="glow"></div>
     <div class="fbody" id="fbody"></div>
     <div class="fig" id="fig"><span class="flab" id="flab"></span><svg id="fsvg" role="img"></svg></div>
@@ -178,7 +181,6 @@ button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 
   <div class="filters" id="filters">
     <div id="chips" style="display:contents"></div>
-    <label class="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search stats" aria-label="Search stats"></label>
   </div>
   <div class="grid" id="grid"></div>
 </main>
@@ -469,7 +471,7 @@ function drawFig(){
         h+=`<text x="${tx}" y="${base+24}" text-anchor="${anchor}">${esc(p[0])}</text>`;
       }
     });
-    const span=x1-x0;$("#flab").textContent=(span>=50?span+" years of data":"")+(zero?"":(span>=50?" · ":"")+"Axis zoomed in to show the change");
+    const span=x1-x0;$("#flab").textContent=[d[9]||"",span>=50?span+" years of data":"",zero?"":"Axis zoomed in to show the change"].filter(Boolean).join(" · ");
     svg.setAttribute("aria-label",`Trend from ${P[0][0]} (${fmt(P[0][1])}) to ${P[n-1][0]} (${fmt(P[n-1][1])})`);
   }else if(c.k==="s"){
     const v=Math.max(0,Math.min(100,c.v)),filled=Math.round(v);
@@ -494,9 +496,10 @@ function drawFig(){
 }
 const ro=new ResizeObserver(()=>drawFig());ro.observe($("#fsvg"));
 
+const safeUrl=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:"";
 function feat(a){
   const L=all(),n=L.length;S.f=((S.f%n)+n)%n;const d=L[S.f];cur=d;anim=a;
-  $("#fbody").innerHTML=`<div class="${a?"fin":""}"><div class="fcat"><b>${S.m==="good"?"Better":"Worse"}</b> · ${esc(d[0])} · ${S.r==="us"?"United States":"World"}</div><p class="fnum">${num(d[1],d[2])}</p></div><div class="${a?"fin":""}" style="animation-delay:60ms"><h2 class="ftitle">${esc(d[3])}</h2>${d[4]?`<p class="fdet">${esc(d[4])}</p>`:""}<p class="fsrc">Source: ${esc(d[5])}, ${esc(d[6])}</p></div>`;
+  $("#fbody").innerHTML=`<div class="${a?"fin":""}"><div class="fcat"><b>${S.m==="good"?"Better":"Worse"}</b> · ${esc(d[0])} · ${S.r==="us"?"United States":"World"}</div><p class="fnum">${num(d[1],d[2])}</p></div><div class="${a?"fin":""}" style="animation-delay:60ms"><h2 class="ftitle">${esc(d[3])}</h2>${d[4]?`<p class="fdet">${esc(d[4])}</p>`:""}<p class="fsrc">Source: ${safeUrl(d[8])?`<a href="${esc(safeUrl(d[8]))}" target="_blank" rel="noopener">${esc(d[5])}, ${esc(d[6])} ↗</a>`:`${esc(d[5])}, ${esc(d[6])}`}</p></div>`;
   $("#count").textContent=(S.f+1)+" of "+n;
   document.querySelectorAll(".card").forEach(c=>c.classList.toggle("on",+c.dataset.i===S.f));
   drawFig();restartBar();
@@ -510,7 +513,7 @@ function chips(){
 
 function grid(){
   const L=list(),g=$("#grid");
-  g.innerHTML=L.length?L.map((o,k)=>{const d=o.d;return`<button class="card${o.i===S.f?" on":""}" data-i="${o.i}" style="--i:${Math.min(k,24)}"><span class="ccat"><i></i>${esc(d[0])}</span><span class="cnum">${num(d[1],d[2])}</span><h3 class="ct">${esc(d[3])}</h3>${d[4]?`<p class="cd">${esc(d[4])}</p>`:""}${mini(d)}<span class="cs"><span>${esc(d[5])}</span><b>${esc(d[6])}</b></span></button>`}).join(""):`<p class="empty">No stats match that search.</p>`;
+  g.innerHTML=L.length?L.map((o,k)=>{const d=o.d,u=safeUrl(d[8]);return`<${u?"a":"button"} class="card${o.i===S.f?" on":""}" data-i="${o.i}" style="--i:${Math.min(k,24)}"${u?` href="${esc(u)}" target="_blank" rel="noopener" title="Open the source: ${esc(d[5])}"`:""}><span class="ccat"><i></i>${esc(d[0])}</span><span class="cnum">${num(d[1],d[2])}</span><h3 class="ct">${esc(d[3])}</h3>${d[4]?`<p class="cd">${esc(d[4])}</p>`:""}${mini(d)}<span class="cs"><span>${esc(d[5])}${u?' <i class="ext" aria-hidden="true">↗</i>':""}</span><b>${esc(d[6])}</b></span></${u?"a":"button"}>`}).join(""):`<p class="empty">No stats match that search.</p>`;
 }
 
 function render(swap){
@@ -523,7 +526,7 @@ function render(swap){
 let timer=null,paused=false;
 function restartBar(){
   const b=$("#bar");b.classList.remove("run");void b.offsetWidth;clearTimeout(timer);
-  if(reduce||paused)return;
+  if(reduce||paused||$("#feat").hidden)return;
   b.classList.add("run");timer=setTimeout(()=>{S.f++;feat(true)},8000);
 }
 
@@ -531,8 +534,8 @@ $("#theme").addEventListener("click",e=>{const b=e.target.closest("button");if(!
 $("#reg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===S.r)return;S.r=b.dataset.v;S.f=0;S.cat="All";render(true)});
 $("#mode").addEventListener("click",e=>{const b=e.target.closest("button");if(!b||b.dataset.v===S.m)return;S.m=b.dataset.v;S.f=0;S.cat="All";render(true)});
 $("#chips").addEventListener("click",e=>{const b=e.target.closest(".chip");if(!b)return;S.cat=b.dataset.c;chips();grid()});
-$("#q").addEventListener("input",e=>{S.q=e.target.value;grid()});
-$("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(!c)return;S.f=+c.dataset.i;feat(true);$("#feat").scrollIntoView({behavior:reduce?"auto":"smooth",block:"start"})});
+$("#q")?.addEventListener("input",e=>{S.q=e.target.value;grid()});
+$("#grid").addEventListener("click",e=>{const c=e.target.closest(".card");if(!c||c.tagName==="A")return;S.f=+c.dataset.i;feat(false)});
 $("#prev").addEventListener("click",()=>{S.f--;feat(true)});
 $("#next").addEventListener("click",()=>{S.f++;feat(true)});
 $("#shuf").addEventListener("click",()=>{const n=all().length;let k=S.f;while(n>1&&k===S.f)k=Math.floor(Math.random()*n);S.f=k;feat(true)});
@@ -540,7 +543,7 @@ const F=$("#feat");
 F.addEventListener("mouseenter",()=>{paused=true;restartBar()});
 F.addEventListener("mouseleave",()=>{paused=false;restartBar()});
 document.addEventListener("visibilitychange",()=>{paused=document.hidden;restartBar()});
-document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT")return;if(e.key==="ArrowRight"){S.f++;feat(true)}if(e.key==="ArrowLeft"){S.f--;feat(true)}});
+document.addEventListener("keydown",e=>{if(e.target.tagName==="INPUT"||$("#feat").hidden)return;if(e.key==="ArrowRight"){S.f++;feat(true)}if(e.key==="ArrowLeft"){S.f--;feat(true)}});
 
 applyTheme();render(false);
 }
