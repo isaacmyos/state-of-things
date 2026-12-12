@@ -110,6 +110,16 @@ for r in out:
                 d[5]='CDC'; d[8]='https://www.cdc.gov/measles/data-research/index.html'
             mm=_re.match(r'^([−\-+$]?[\d.,]+[MBKT%×+]?)\s+(.+)$',str(d[1]))
             if not d[2] and mm: d[1],d[2]=mm.group(1),mm.group(2)   # keep units out of the big number
+# monthly freshness refreshes (pipeline/refresh-YYYY-MM.json, applied in date order): replace a row by region + title
+import glob as _glob
+for fn in sorted(_glob.glob(B+'refresh-*.json')):
+    for f in json.load(open(fn)):
+        hit=False
+        for m in out[f['region']]:
+            for i,d in enumerate(out[f['region']][m]):
+                if d[3]==f['title']: out[f['region']][m][i]=list(f['row']); hit=True
+        log.append(('refresh ' if hit else 'REFRESH-MISS ')+os.path.basename(fn)+' '+f['title'][:40])
+        if not hit: raise SystemExit('refresh target not found: '+f['title'])
 # validation
 bad=[]
 for r in out:

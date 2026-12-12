@@ -1,0 +1,53 @@
+[
+ {
+  "region": "us",
+  "title": "Measles cases hit the most since 1991",
+  "checked": "CDC measles data page, updated 2026-12-11: 7,828 confirmed cases as of Dec. 10, 2026; 2025 full year 2,289; 2024 285; 2019 1,274",
+  "row": [
+   "Health",
+   "7,800+",
+   "cases",
+   "Measles cases hit the most since 1991",
+   "Confirmed cases through Dec. 10, 2026, more than 3 times 2025. The US lost its measles elimination status in November 2026.",
+   "CDC",
+   "2026",
+   "t:2019:1274,2024:285,2025:2289,2026:7828",
+   "https://www.cdc.gov/measles/data-research/index.html",
+   "US measles cases per year"
+  ]
+ },
+ {
+  "region": "world",
+  "title": "Malaria deaths",
+  "checked": "WHO World Malaria Report 2026 (released 2026-12-09), Table 2.1 point estimates; the full series is re-estimated each edition, so all points come from this edition",
+  "row": [
+   "Health",
+   "634,000",
+   "",
+   "Malaria deaths",
+   "Up about 6,000 from 2024 as cases rose by 9 million, and drug resistance is spreading. Deaths fell by more than a third from 2000 to 2015, then crept back up.",
+   "WHO World Malaria Report 2026",
+   "2025",
+   "t:2000:856000,2005:736000,2010:663000,2015:555000,2020:605000,2024:628000,2025:634000",
+   "https://iris.who.int/items/6482dcc1-78e5-4cc7-a9ea-4c6bded3a730",
+   "Estimated malaria deaths worldwide per year"
+  ]
+ },
+ {
+  "region": "world",
+  "title": "Drop in wild polio since 1988",
+  "checked": "GPEI Annual Report 2025 (Nov 2026): 52 WPV1 cases in 2025 (Pakistan 31, Afghanistan 21); 2024 baseline 99 (Table A1.1); headline and description use the report's own \">99%\" since 1988 (fact-check 2026-12-12)",
+  "row": [
+   "Health",
+   ">99%",
+   "",
+   "Drop in wild polio since 1988",
+   "Wild polio cases have fallen by more than 99% since 1988. There were 52 in 2025, all in Pakistan and Afghanistan.",
+   "GPEI",
+   "2025",
+   "t:2001:483,2005:1979,2010:1352,2015:74,2020:140,2023:12,2024:99,2025:52",
+   "https://polioeradication.org/wp-content/uploads/2026/11/GPEI-2025-Annual-Report.pdf",
+   "Reported wild poliovirus cases worldwide per year"
+  ]
+ }
+]
