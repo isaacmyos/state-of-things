@@ -49,5 +49,22 @@
    "https://polioeradication.org/wp-content/uploads/2026/11/GPEI-2025-Annual-Report.pdf",
    "Reported wild poliovirus cases worldwide per year"
   ]
+ },
+ {
+  "region": "us",
+  "title": "Teen drinking has fallen by nearly half since 2000",
+  "checked": "NIH news release 2026-12-11 (Monitoring the Future 2026): 38% of 12th graders used alcohol in the past 12 months, stable from 2025; NIH gives whole numbers only (the MTF dashboard needs a browser), 2025 point set to 41.1 from MTF annual report Table D-38 (independent fact-check 2026-12-13); earlier points unchanged from fact-check A",
+  "row": [
+   "Youth",
+   "38%",
+   "",
+   "Teen drinking has fallen by nearly half since 2000",
+   "38% of high school seniors drank alcohol in the past year in 2026, down from 73% in 2000.",
+   "NIDA / Monitoring the Future",
+   "2026",
+   "t:2000:73.2,2005:68.6,2010:65.2,2015:58.2,2019:52.1,2022:51.9,2023:45.7,2024:41.7,2025:41.1,2026:38",
+   "https://www.nih.gov/news-events/news-releases/us-teens-continue-abstain-drug-use-historically-high-levels-annual-survey-finds",
+   "12th graders who drank alcohol in the past 12 months, %"
+  ]
  }
 ]
